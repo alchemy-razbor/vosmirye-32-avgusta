@@ -1,2995 +1,3447 @@
 {
-  "bookId": "vosmirye-32-avgusta",
-  "bookTitle": "Восьмирье. 32 августа",
-  "bookAuthor": "Марина Ясинская",
-  "totalDurationSec": 4984.35,
-  "defaultQuestionDurationSec": 12,
-  "chapters": [
+ "bookId": "vosmirye-32-avgusta",
+ "bookTitle": "Восьмирье. 32 августа",
+ "bookAuthor": "Марина Ясинская",
+ "totalDurationSec": 5507.49,
+ "defaultQuestionDurationSec": 12,
+ "chapters": [
+  {
+   "id": "ch00",
+   "number": 0,
+   "title": "Раздел 0. Вступление",
+   "shortTitle": "Вступление",
+   "duration": 102.79,
+   "audio": "media/chapters/ch00.mp3",
+   "slides": [
     {
-      "id": "ch00",
-      "number": 0,
-      "title": "Раздел 0. Вступление",
-      "shortTitle": "Вступление",
-      "duration": 102.79,
-      "audio": "media/chapters/ch00.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch00_001.webp",
-          "title": "Сказочный город с восемью башнями с часами…"
-        },
-        {
-          "time": 3.81,
-          "src": "media/slides/ch00_002.webp",
-          "title": "Восемь светящихся пушистых зверьков-мечт разных цветов сидят…"
-        },
-        {
-          "time": 13.34,
-          "src": "media/slides/ch00_003.webp",
-          "title": "Старый отрывной календарь на деревянном столе"
-        },
-        {
-          "time": 18.12,
-          "src": "media/slides/ch00_004.webp",
-          "title": "Улица сказочного города"
-        },
-        {
-          "time": 29.8,
-          "src": "media/slides/ch00_005.webp",
-          "title": "Девочка Вика и её мама идут по…"
-        },
-        {
-          "time": 37.77,
-          "src": "media/slides/ch00_006.webp",
-          "title": "Вика читает книжку на скамейке заброшенной автобусной…"
-        },
-        {
-          "time": 43.65,
-          "src": "media/slides/ch00_007.webp",
-          "title": "Вика на пороге дома смотрит на закат"
-        },
-        {
-          "time": 52.85,
-          "src": "media/slides/ch00_008.webp",
-          "title": "Худой мужчина в белой рубашке с кружевными…"
-        },
-        {
-          "time": 56.68,
-          "src": "media/slides/ch00_009.webp",
-          "title": "Полки с банками варенья"
-        },
-        {
-          "time": 60.98,
-          "src": "media/slides/ch00_010.webp",
-          "title": "Живая стена чёрного тумана поднимается до неба…"
-        },
-        {
-          "time": 66.72,
-          "src": "media/slides/ch00_011.webp",
-          "title": "Маленькая фигурка Вики с рюкзаком стоит перед…"
-        },
-        {
-          "time": 74.7,
-          "src": "media/slides/ch00_012.webp",
-          "title": "Раскрытая книга на столе"
-        },
-        {
-          "time": 80.72,
-          "src": "media/slides/ch00_013.webp",
-          "title": "Полная разноцветных морских стёкол"
-        },
-        {
-          "time": 94.84,
-          "src": "media/slides/ch00_014.webp",
-          "title": "Листки которого срывает ветер и уносит к…"
-        }
-      ],
-      "questions": [],
-      "circles": []
+     "time": 0.0,
+     "src": "media/slides/ch00_001.webp",
+     "title": "Сказочный город с восемью башнями с часами…"
     },
     {
-      "id": "ch01",
-      "number": 1,
-      "title": "Раздел 1. Секретик",
-      "shortTitle": "Секретик",
-      "duration": 288.76,
-      "audio": "media/chapters/ch01.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch01_001.webp",
-          "title": "Вика сидит на корточках за старой остановкой…"
-        },
-        {
-          "time": 7.24,
-          "src": "media/slides/ch01_002.webp",
-          "title": "Вика оглядывается через плечо"
-        },
-        {
-          "time": 26.08,
-          "src": "media/slides/ch01_003.webp",
-          "title": "Разноцветные обкатанные морем стёкла"
-        },
-        {
-          "time": 31.16,
-          "src": "media/slides/ch01_004.webp",
-          "title": "Вика на морском пляже собирает стёкла в…"
-        },
-        {
-          "time": 40.18,
-          "src": "media/slides/ch01_005.webp",
-          "title": "Морские стёкла рядом с янтарём и жемчужиной…"
-        },
-        {
-          "time": 46.39,
-          "src": "media/slides/ch01_006.webp",
-          "title": "Волна накатывает на острый осколок стекла на…"
-        },
-        {
-          "time": 58.88,
-          "src": "media/slides/ch01_007.webp",
-          "title": "Одичавшие яблоневые сады и заброшенная дорога"
-        },
-        {
-          "time": 68.86,
-          "src": "media/slides/ch01_008.webp",
-          "title": "Вика читает на скамейке остановки"
-        },
-        {
-          "time": 74.64,
-          "src": "media/slides/ch01_009.webp",
-          "title": "К заброшенной остановке подъезжает сказочный автобус"
-        },
-        {
-          "time": 84.63,
-          "src": "media/slides/ch01_010.webp",
-          "title": "Вика выкапывает ямку за остановкой"
-        },
-        {
-          "time": 93.56,
-          "src": "media/slides/ch01_011.webp",
-          "title": "Стёкла"
-        },
-        {
-          "time": 101.4,
-          "src": "media/slides/ch01_012.webp",
-          "title": "Сверху падает тень от детской руки"
-        },
-        {
-          "time": 109.73,
-          "src": "media/slides/ch01_013.webp",
-          "title": "Горсть морских стёкол сверкает как драгоценность"
-        },
-        {
-          "time": 121.09,
-          "src": "media/slides/ch01_014.webp",
-          "title": "Утро тридцать первого августа"
-        },
-        {
-          "time": 134.79,
-          "src": "media/slides/ch01_015.webp",
-          "title": "Открытая мамина шкатулка с украшениями на комоде"
-        },
-        {
-          "time": 139.62,
-          "src": "media/slides/ch01_016.webp",
-          "title": "Кулон в медной оправе меняет цвет с…"
-        },
-        {
-          "time": 148.74,
-          "src": "media/slides/ch01_017.webp",
-          "title": "Старинное кольцо в форме морского конька на…"
-        },
-        {
-          "time": 155.19,
-          "src": "media/slides/ch01_018.webp",
-          "title": "Вика достаёт из бархатного мешочка прозрачно-голубой стеклянный…"
-        },
-        {
-          "time": 167.87,
-          "src": "media/slides/ch01_019.webp",
-          "title": "Держа полумесяц на ладони у окна"
-        },
-        {
-          "time": 171.91,
-          "src": "media/slides/ch01_020.webp",
-          "title": "Мама на пляже показывает маленькой Вике на…"
-        },
-        {
-          "time": 187.63,
-          "src": "media/slides/ch01_021.webp",
-          "title": "Вика прячет полумесяц в карман джинсов"
-        },
-        {
-          "time": 196.05,
-          "src": "media/slides/ch01_022.webp",
-          "title": "Рядом друг с другом"
-        },
-        {
-          "time": 203.74,
-          "src": "media/slides/ch01_023.webp",
-          "title": "Мама закрывает шкатулку на ключ и ставит…"
-        },
-        {
-          "time": 218.57,
-          "src": "media/slides/ch01_024.webp",
-          "title": "Витрина книжного магазина с тетрадями"
-        },
-        {
-          "time": 221.95,
-          "src": "media/slides/ch01_025.webp",
-          "title": "Вика с грустью смотрит на школьные витрины"
-        },
-        {
-          "time": 234.61,
-          "src": "media/slides/ch01_026.webp",
-          "title": "Вика в одичавшем саду срывает нагретое солнцем…"
-        },
-        {
-          "time": 237.88,
-          "src": "media/slides/ch01_027.webp",
-          "title": "Вика на берегу старого карьера-озера строит башенки…"
-        },
-        {
-          "time": 247.22,
-          "src": "media/slides/ch01_028.webp",
-          "title": "Вика лежит на скамейке остановки"
-        },
-        {
-          "time": 257.95,
-          "src": "media/slides/ch01_029.webp",
-          "title": "Тени удлиняются"
-        },
-        {
-          "time": 262.07,
-          "src": "media/slides/ch01_030.webp",
-          "title": "Вика на остановке"
-        },
-        {
-          "time": 280.33,
-          "src": "media/slides/ch01_031.webp",
-          "title": "Огромный календарь-стена и маленькая девочка перед ним"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c02_ch01_0",
-          "shortsCode": "Круг 2",
-          "time": 101.6,
-          "question": "Зачем двенадцатилетней Вике «секретик», если ей самой стыдно?",
-          "anchor": "Остановимся на минуту. Двенадцатилетней девочке стыдно за свой тайник. Стыдно",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c04_ch01_0",
-          "shortsCode": "Круг 4",
-          "time": 196.25,
-          "question": "Почему Вика хочет быть как мама — и что мама прячет?",
-          "anchor": "У мамы — шкатулка с необычным, у дочки — тайник",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c01_ch01_0",
-          "shortsCode": "Круг 1",
-          "time": 262.27,
-          "question": "Почему сказка о другом мире начинается с последнего дня каникул?",
-          "anchor": "Странное начало для сказки о другом мире. Ни урагана, ни",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 3.81,
+     "src": "media/slides/ch00_002.webp",
+     "title": "Восемь светящихся пушистых зверьков-мечт разных цветов сидят…"
     },
     {
-      "id": "ch02",
-      "number": 2,
-      "title": "Раздел 2. Колька и тридцать второе августа",
-      "shortTitle": "Колька и тридцать второе августа",
-      "duration": 482.95,
-      "audio": "media/chapters/ch02.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch02_001.webp",
-          "title": "Вика у тайника расчищает землю над крышкой…"
-        },
-        {
-          "time": 6.29,
-          "src": "media/slides/ch02_002.webp",
-          "title": "Вика держит голубой полумесяц над стёклами"
-        },
-        {
-          "time": 12.79,
-          "src": "media/slides/ch02_003.webp",
-          "title": "Белый бультерьер с чёрными пятнами и злой…"
-        },
-        {
-          "time": 18.08,
-          "src": "media/slides/ch02_004.webp",
-          "title": "Рыжий толстый мальчишка Колька с бультерьером Рафом…"
-        },
-        {
-          "time": 30.73,
-          "src": "media/slides/ch02_005.webp",
-          "title": "Раф лает и наскакивает на прохожих малышей"
-        },
-        {
-          "time": 42.42,
-          "src": "media/slides/ch02_006.webp",
-          "title": "Вика наскоро засыпает тайник"
-        },
-        {
-          "time": 52.52,
-          "src": "media/slides/ch02_007.webp",
-          "title": "Вика замахивается рюкзаком на пса"
-        },
-        {
-          "time": 54.0,
-          "src": "media/slides/ch02_008.webp",
-          "title": "Колька толкает Вику"
-        },
-        {
-          "time": 64.46,
-          "src": "media/slides/ch02_009.webp",
-          "title": "Колька сидит на корточках над раскопанным секретиком…"
-        },
-        {
-          "time": 70.37,
-          "src": "media/slides/ch02_010.webp",
-          "title": "Колька отбрасывает крышку и сгребает стёкла вместе…"
-        },
-        {
-          "time": 76.74,
-          "src": "media/slides/ch02_011.webp",
-          "title": "Вика на земле"
-        },
-        {
-          "time": 88.78,
-          "src": "media/slides/ch02_012.webp",
-          "title": "Вика молча бросается на Кольку"
-        },
-        {
-          "time": 96.7,
-          "src": "media/slides/ch02_013.webp",
-          "title": "Колька упал и отползает к кустам"
-        },
-        {
-          "time": 104.62,
-          "src": "media/slides/ch02_014.webp",
-          "title": "Колька носком кроссовки отбрасывает стёклышко в кусты"
-        },
-        {
-          "time": 111.7,
-          "src": "media/slides/ch02_015.webp",
-          "title": "Крышка отброшена"
-        },
-        {
-          "time": 120.74,
-          "src": "media/slides/ch02_016.webp",
-          "title": "Колька идёт прочь"
-        },
-        {
-          "time": 134.38,
-          "src": "media/slides/ch02_017.webp",
-          "title": "Вика на коленях ищет на ощупь в…"
-        },
-        {
-          "time": 141.48,
-          "src": "media/slides/ch02_018.webp",
-          "title": "Под яблоневым корнем блестит голубой полумесяц"
-        },
-        {
-          "time": 151.24,
-          "src": "media/slides/ch02_019.webp",
-          "title": "Вика смотрит на горизонт"
-        },
-        {
-          "time": 156.74,
-          "src": "media/slides/ch02_020.webp",
-          "title": "Старое выцветшее объявление на фонарном столбе у…"
-        },
-        {
-          "time": 161.6,
-          "src": "media/slides/ch02_021.webp",
-          "title": "То же объявление в сумерках загорается яркими…"
-        },
-        {
-          "time": 178.44,
-          "src": "media/slides/ch02_022.webp",
-          "title": "Вика торопится по дороге"
-        },
-        {
-          "time": 185.31,
-          "src": "media/slides/ch02_023.webp",
-          "title": "Фонарные столбы вдоль дороги стали ниже"
-        },
-        {
-          "time": 196.76,
-          "src": "media/slides/ch02_024.webp",
-          "title": "Вика смотрит на экран телефона без связи"
-        },
-        {
-          "time": 204.89,
-          "src": "media/slides/ch02_025.webp",
-          "title": "Навстречу из темноты выскакивает пушистый зверёк размером…"
-        },
-        {
-          "time": 214.19,
-          "src": "media/slides/ch02_026.webp",
-          "title": "Вика присела и протягивает руку"
-        },
-        {
-          "time": 219.88,
-          "src": "media/slides/ch02_027.webp",
-          "title": "Зверёк бежит вперёд по лесной дороге"
-        },
-        {
-          "time": 230.21,
-          "src": "media/slides/ch02_028.webp",
-          "title": "Одинокий двухэтажный дом с треугольной крышей и…"
-        },
-        {
-          "time": 234.74,
-          "src": "media/slides/ch02_029.webp",
-          "title": "На пороге высокий худой мужчина в длинном…"
-        },
-        {
-          "time": 244.15,
-          "src": "media/slides/ch02_030.webp",
-          "title": "Вика растерянно объясняет"
-        },
-        {
-          "time": 255.0,
-          "src": "media/slides/ch02_031.webp",
-          "title": "Нилс взволнованно наклоняется"
-        },
-        {
-          "time": 262.56,
-          "src": "media/slides/ch02_032.webp",
-          "title": "Нилс в восторге всплёскивает руками и распахивает…"
-        },
-        {
-          "time": 273.07,
-          "src": "media/slides/ch02_033.webp",
-          "title": "Пучки трав на балках"
-        },
-        {
-          "time": 286.39,
-          "src": "media/slides/ch02_034.webp",
-          "title": "Зверёк свернулся на коленях у Вики за…"
-        },
-        {
-          "time": 293.85,
-          "src": "media/slides/ch02_035.webp",
-          "title": "Нилс заваривает чай с ритуальной тщательностью"
-        },
-        {
-          "time": 298.73,
-          "src": "media/slides/ch02_036.webp",
-          "title": "Вика шёпотом спрашивает"
-        },
-        {
-          "time": 301.44,
-          "src": "media/slides/ch02_037.webp",
-          "title": "Нилс садится напротив"
-        },
-        {
-          "time": 312.46,
-          "src": "media/slides/ch02_038.webp",
-          "title": "Вика отпивает чай"
-        },
-        {
-          "time": 328.84,
-          "src": "media/slides/ch02_039.webp",
-          "title": "Целый мир раскалывается на парящие куски-Осколки"
-        },
-        {
-          "time": 339.8,
-          "src": "media/slides/ch02_040.webp",
-          "title": "Между парящими Осколками земли клубится плотная пелена…"
-        },
-        {
-          "time": 347.47,
-          "src": "media/slides/ch02_041.webp",
-          "title": "На двух разных Осколках люди тянут руки…"
-        },
-        {
-          "time": 360.92,
-          "src": "media/slides/ch02_042.webp",
-          "title": "Вика мечтает на остановке о волшебном автобусе"
-        },
-        {
-          "time": 369.81,
-          "src": "media/slides/ch02_043.webp",
-          "title": "Вика за столом на чужой кухне"
-        },
-        {
-          "time": 386.62,
-          "src": "media/slides/ch02_044.webp",
-          "title": "Нилс утешает Вику"
-        },
-        {
-          "time": 392.99,
-          "src": "media/slides/ch02_045.webp",
-          "title": "Приоткрытая"
-        },
-        {
-          "time": 403.48,
-          "src": "media/slides/ch02_046.webp",
-          "title": "Вика с надеждой спрашивает"
-        },
-        {
-          "time": 421.86,
-          "src": "media/slides/ch02_047.webp",
-          "title": "Восемь листков календаря веером"
-        },
-        {
-          "time": 427.59,
-          "src": "media/slides/ch02_048.webp",
-          "title": "Вика одиноко сидит"
-        },
-        {
-          "time": 441.18,
-          "src": "media/slides/ch02_049.webp",
-          "title": "Нилс сыплет в чайник щепотку сушёного спокойствия…"
-        },
-        {
-          "time": 450.23,
-          "src": "media/slides/ch02_050.webp",
-          "title": "Вика уснула за столом"
-        },
-        {
-          "time": 452.89,
-          "src": "media/slides/ch02_051.webp",
-          "title": "Полная луна над заброшенной остановкой"
-        },
-        {
-          "time": 466.5,
-          "src": "media/slides/ch02_052.webp",
-          "title": "Одна тропа к светящемуся сказочному лесу"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c03_ch02_0",
-          "shortsCode": "Круг 3",
-          "time": 111.9,
-          "question": "Что мир Вики делает с иным — и кто такой Колька?",
-          "anchor": "Кольку раздражает не драка. Его раздражает сокровище. Что именно он",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c06_ch02_0",
-          "shortsCode": "Круг 6",
-          "time": 453.09,
-          "question": "Время остановилось — это подарок или побег?",
-          "anchor": "Посмотрите, что случилось. Вике не хотелось, чтобы тридцать первое августа",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 13.34,
+     "src": "media/slides/ch00_003.webp",
+     "title": "Старый отрывной календарь на деревянном столе"
     },
     {
-      "id": "ch03",
-      "number": 3,
-      "title": "Раздел 3. Приют бездомных мечт",
-      "shortTitle": "Приют бездомных мечт",
-      "duration": 470.93,
-      "audio": "media/chapters/ch03.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch03_001.webp",
-          "title": "Вика просыпается в маленькой спальне под самой…"
-        },
-        {
-          "time": 10.52,
-          "src": "media/slides/ch03_002.webp",
-          "title": "Вика выглядывает в окно у самого пола"
-        },
-        {
-          "time": 20.17,
-          "src": "media/slides/ch03_003.webp",
-          "title": "Вика сидя на кровати нащупывает в кармане…"
-        },
-        {
-          "time": 28.04,
-          "src": "media/slides/ch03_004.webp",
-          "title": "Светящаяся мечта ведёт Вику по деревянному коридору…"
-        },
-        {
-          "time": 31.91,
-          "src": "media/slides/ch03_005.webp",
-          "title": "Большая комната приюта"
-        },
-        {
-          "time": 44.64,
-          "src": "media/slides/ch03_006.webp",
-          "title": "Нилс в белой рубашке с кружевными манжетами…"
-        },
-        {
-          "time": 53.58,
-          "src": "media/slides/ch03_007.webp",
-          "title": "Нилс с гордостью обводит рукой приют"
-        },
-        {
-          "time": 62.52,
-          "src": "media/slides/ch03_008.webp",
-          "title": "Горожане издали показывают пальцем на одинокий дом…"
-        },
-        {
-          "time": 70.76,
-          "src": "media/slides/ch03_009.webp",
-          "title": "Нилс с интересом спрашивает Вику"
-        },
-        {
-          "time": 77.2,
-          "src": "media/slides/ch03_010.webp",
-          "title": "Маленькая шестилетняя Вика в балетном классе у…"
-        },
-        {
-          "time": 86.3,
-          "src": "media/slides/ch03_011.webp",
-          "title": "Высокая сухая прима-балерина с тугим пучком и…"
-        },
-        {
-          "time": 100.32,
-          "src": "media/slides/ch03_012.webp",
-          "title": "Маленькая Вика выходит из класса и твёрдо…"
-        },
-        {
-          "time": 103.14,
-          "src": "media/slides/ch03_013.webp",
-          "title": "Мама молча и внимательно смотрит на маленькую…"
-        },
-        {
-          "time": 113.71,
-          "src": "media/slides/ch03_014.webp",
-          "title": "Держа на руках пушистую мечту"
-        },
-        {
-          "time": 123.5,
-          "src": "media/slides/ch03_015.webp",
-          "title": "Маленький спортсмен годами тренируется"
-        },
-        {
-          "time": 130.99,
-          "src": "media/slides/ch03_016.webp",
-          "title": "Брошенные мечты бродят одни по пустой дороге"
-        },
-        {
-          "time": 139.63,
-          "src": "media/slides/ch03_017.webp",
-          "title": "Золотистая мечта трётся о ноги Вики"
-        },
-        {
-          "time": 146.53,
-          "src": "media/slides/ch03_018.webp",
-          "title": "Вика берёт тёплую мечту на руки и…"
-        },
-        {
-          "time": 155.95,
-          "src": "media/slides/ch03_019.webp",
-          "title": "Вика держит мечту перед лицом и знакомится"
-        },
-        {
-          "time": 166.37,
-          "src": "media/slides/ch03_020.webp",
-          "title": "Нилс тихо говорит"
-        },
-        {
-          "time": 178.25,
-          "src": "media/slides/ch03_021.webp",
-          "title": "Тосты и баночка варенья из лиловых лепестков…"
-        },
-        {
-          "time": 184.47,
-          "src": "media/slides/ch03_022.webp",
-          "title": "Кругленькая женщина с медовыми кудрями варит варенье"
-        },
-        {
-          "time": 197.27,
-          "src": "media/slides/ch03_023.webp",
-          "title": "Вполголоса"
-        },
-        {
-          "time": 205.15,
-          "src": "media/slides/ch03_024.webp",
-          "title": "По жёлто-зелёной дорожке к дому едет старинный…"
-        },
-        {
-          "time": 215.91,
-          "src": "media/slides/ch03_025.webp",
-          "title": "Лукас спрыгивает с колесипеда и обнимает дядю…"
-        },
-        {
-          "time": 221.51,
-          "src": "media/slides/ch03_026.webp",
-          "title": "Лукас вытаращил глаза и тычет пальцем в…"
-        },
-        {
-          "time": 232.45,
-          "src": "media/slides/ch03_027.webp",
-          "title": "Нилс торжественно и тихо говорит"
-        },
-        {
-          "time": 236.23,
-          "src": "media/slides/ch03_028.webp",
-          "title": "Лукас в восторге засыпает Вику вопросами"
-        },
-        {
-          "time": 242.4,
-          "src": "media/slides/ch03_029.webp",
-          "title": "Вика молча смотрит на восторженного Лукаса"
-        },
-        {
-          "time": 247.67,
-          "src": "media/slides/ch03_030.webp",
-          "title": "Нилс протягивает Вике кусочек проволоки и шнурок"
-        },
-        {
-          "time": 254.14,
-          "src": "media/slides/ch03_031.webp",
-          "title": "Мощёная дорога ведёт в аккуратный лес вдоль…"
-        },
-        {
-          "time": 264.42,
-          "src": "media/slides/ch03_032.webp",
-          "title": "Вика на ходу обматывает голубой полумесяц проволокой"
-        },
-        {
-          "time": 275.5,
-          "src": "media/slides/ch03_033.webp",
-          "title": "Вокруг Лукаса вьётся оранжевая дымка в синюю…"
-        },
-        {
-          "time": 288.76,
-          "src": "media/slides/ch03_034.webp",
-          "title": "Вика среди мечт и цветных дымок чувств"
-        },
-        {
-          "time": 297.82,
-          "src": "media/slides/ch03_035.webp",
-          "title": "Вика прикрывает кулон рукой и оглядывается"
-        },
-        {
-          "time": 306.88,
-          "src": "media/slides/ch03_036.webp",
-          "title": "Кулон на шее Вики"
-        },
-        {
-          "time": 316.89,
-          "src": "media/slides/ch03_037.webp",
-          "title": "Вика среди светящихся мечт прикрывает кулон ладонью…"
-        },
-        {
-          "time": 324.44,
-          "src": "media/slides/ch03_038.webp",
-          "title": "Морщится"
-        },
-        {
-          "time": 331.27,
-          "src": "media/slides/ch03_039.webp",
-          "title": "Вдали сплошная стена живого чёрного тумана до…"
-        },
-        {
-          "time": 348.28,
-          "src": "media/slides/ch03_040.webp",
-          "title": "Лукас шёпотом рассказывает"
-        },
-        {
-          "time": 372.26,
-          "src": "media/slides/ch03_041.webp",
-          "title": "Нилс бросается в стену чёрного тумана искать…"
-        },
-        {
-          "time": 382.26,
-          "src": "media/slides/ch03_042.webp",
-          "title": "Нилс возвращается из тумана сам не свой"
-        },
-        {
-          "time": 394.76,
-          "src": "media/slides/ch03_043.webp",
-          "title": "Пустая детская спальня под крышей с восемью…"
-        },
-        {
-          "time": 404.16,
-          "src": "media/slides/ch03_044.webp",
-          "title": "Мальчишки на колесипедах едут вдоль края Тумарья…"
-        },
-        {
-          "time": 414.97,
-          "src": "media/slides/ch03_045.webp",
-          "title": "Таинственный силуэт темнохода выходит из чёрного тумана…"
-        },
-        {
-          "time": 423.61,
-          "src": "media/slides/ch03_046.webp",
-          "title": "Тёмная фигура темнохода"
-        },
-        {
-          "time": 435.04,
-          "src": "media/slides/ch03_047.webp",
-          "title": "Вика задумчиво смотрит на Лукаса по дороге…"
-        },
-        {
-          "time": 446.98,
-          "src": "media/slides/ch03_048.webp",
-          "title": "Лукас мечтательно смотрит на туман"
-        },
-        {
-          "time": 456.8,
-          "src": "media/slides/ch03_049.webp",
-          "title": "Вика серьёзно спрашивает"
-        },
-        {
-          "time": 464.3,
-          "src": "media/slides/ch03_050.webp",
-          "title": "Лукас идёт молча"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c07_ch03_0",
-          "shortsCode": "Круг 7",
-          "time": 288.96,
-          "question": "Что происходит с даром, когда он становится нормой?",
-          "anchor": "Заметили? Дома Вика прятала свои стёкла, а здесь видит мечты,",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 18.12,
+     "src": "media/slides/ch00_004.webp",
+     "title": "Улица сказочного города"
     },
     {
-      "id": "ch04",
-      "number": 4,
-      "title": "Раздел 4. Пекарня смеха",
-      "shortTitle": "Пекарня смеха",
-      "duration": 364.64,
-      "audio": "media/chapters/ch04.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch04_001.webp",
-          "title": "Нилс ждёт на крыльце в сюртуке и…"
-        },
-        {
-          "time": 14.88,
-          "src": "media/slides/ch04_002.webp",
-          "title": "Нилс делано бодро утешает Вику"
-        },
-        {
-          "time": 26.88,
-          "src": "media/slides/ch04_003.webp",
-          "title": "Вика честно вздыхает"
-        },
-        {
-          "time": 33.55,
-          "src": "media/slides/ch04_004.webp",
-          "title": "Ванилька сидит у неё на плече"
-        },
-        {
-          "time": 48.92,
-          "src": "media/slides/ch04_005.webp",
-          "title": "Город Ово в низине"
-        },
-        {
-          "time": 56.89,
-          "src": "media/slides/ch04_006.webp",
-          "title": "Флажки"
-        },
-        {
-          "time": 68.29,
-          "src": "media/slides/ch04_007.webp",
-          "title": "Нилс вполголоса договаривается с Викой на краю…"
-        },
-        {
-          "time": 76.89,
-          "src": "media/slides/ch04_008.webp",
-          "title": "Восемь столов с жёлтыми скатертями"
-        },
-        {
-          "time": 85.42,
-          "src": "media/slides/ch04_009.webp",
-          "title": "Лукас высыпает в рот горсть пузырей и…"
-        },
-        {
-          "time": 91.11,
-          "src": "media/slides/ch04_010.webp",
-          "title": "Вика осторожно пробует пузырь двумя пальцами и…"
-        },
-        {
-          "time": 100.58,
-          "src": "media/slides/ch04_011.webp",
-          "title": "Вика закрыла глаза от удовольствия"
-        },
-        {
-          "time": 114.69,
-          "src": "media/slides/ch04_012.webp",
-          "title": "Нилс расспрашивает горожан у столов"
-        },
-        {
-          "time": 118.38,
-          "src": "media/slides/ch04_013.webp",
-          "title": "Невысокий толстячок в зелёном бархатном сюртуке и…"
-        },
-        {
-          "time": 131.92,
-          "src": "media/slides/ch04_014.webp",
-          "title": "Толстячок говорит снисходительно"
-        },
-        {
-          "time": 151.32,
-          "src": "media/slides/ch04_015.webp",
-          "title": "Толстячок хлопает Нилса по плечу"
-        },
-        {
-          "time": 159.02,
-          "src": "media/slides/ch04_016.webp",
-          "title": "Нилс в стороне снимает пенсне и долго…"
-        },
-        {
-          "time": 171.06,
-          "src": "media/slides/ch04_017.webp",
-          "title": "Лукас плутовато подкрадывается сзади к толстячку"
-        },
-        {
-          "time": 178.8,
-          "src": "media/slides/ch04_018.webp",
-          "title": "Толстячок хватается за сползающие шорты"
-        },
-        {
-          "time": 186.54,
-          "src": "media/slides/ch04_019.webp",
-          "title": "Вика украдкой пожимает Нилсу руку"
-        },
-        {
-          "time": 195.2,
-          "src": "media/slides/ch04_020.webp",
-          "title": "Пекарня смеха с пузырями и банки варенья…"
-        },
-        {
-          "time": 204.03,
-          "src": "media/slides/ch04_021.webp",
-          "title": "Нилс один в толпе"
-        },
-        {
-          "time": 213.79,
-          "src": "media/slides/ch04_022.webp",
-          "title": "Нилс поздно вечером подбирает у дороги брошенную…"
-        },
-        {
-          "time": 229.49,
-          "src": "media/slides/ch04_023.webp",
-          "title": "Фрея Хильда у окна возле моста"
-        },
-        {
-          "time": 235.01,
-          "src": "media/slides/ch04_024.webp",
-          "title": "Хильда вглядывается в Вику"
-        },
-        {
-          "time": 238.95,
-          "src": "media/slides/ch04_025.webp",
-          "title": "Хильда тепло улыбается"
-        },
-        {
-          "time": 252.45,
-          "src": "media/slides/ch04_026.webp",
-          "title": "В квартиру Вики входит полная энергичная тётя…"
-        },
-        {
-          "time": 259.08,
-          "src": "media/slides/ch04_027.webp",
-          "title": "Кадка с пальмой переезжает в другой угол"
-        },
-        {
-          "time": 273.52,
-          "src": "media/slides/ch04_028.webp",
-          "title": "Мама растерянно уступает напору тёти"
-        },
-        {
-          "time": 276.75,
-          "src": "media/slides/ch04_029.webp",
-          "title": "Тётя поучает маленькую Вику"
-        },
-        {
-          "time": 287.06,
-          "src": "media/slides/ch04_030.webp",
-          "title": "Маленькая Вика нарочно сидит в пустом классе…"
-        },
-        {
-          "time": 292.39,
-          "src": "media/slides/ch04_031.webp",
-          "title": "Кухня"
-        },
-        {
-          "time": 297.47,
-          "src": "media/slides/ch04_032.webp",
-          "title": "Вика с надеждой выдыхает"
-        },
-        {
-          "time": 307.77,
-          "src": "media/slides/ch04_033.webp",
-          "title": "Вика опустила голову"
-        },
-        {
-          "time": 322.45,
-          "src": "media/slides/ch04_034.webp",
-          "title": "Острая прима-балерина с указкой"
-        },
-        {
-          "time": 343.86,
-          "src": "media/slides/ch04_035.webp",
-          "title": "Вика маленькая перед большими часами"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c08_ch04_0",
-          "shortsCode": "Круг 8",
-          "time": 195.4,
-          "question": "Почему тот, кто видит больше всех, становится изгоем?",
-          "anchor": "Странно, правда? В этом городе пекут смех и, как говорит",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c05_ch04_0",
-          "shortsCode": "Круг 5",
-          "time": 322.65,
-          "question": "Можно ли сопротивляться тому, что не спрашивает о готовности?",
-          "anchor": "Сложим вместе. Острая прима-балерина: ногу выше! Тётя-стихия, у которой одно",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 29.8,
+     "src": "media/slides/ch00_005.webp",
+     "title": "Девочка Вика и её мама идут по…"
     },
     {
-      "id": "ch05",
-      "number": 5,
-      "title": "Раздел 5. Мусор",
-      "shortTitle": "Мусор",
-      "duration": 430.07,
-      "audio": "media/chapters/ch05.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch05_001.webp",
-          "title": "Краски тускнеют"
-        },
-        {
-          "time": 16.25,
-          "src": "media/slides/ch05_002.webp",
-          "title": "Встревоженная толпа на площади"
-        },
-        {
-          "time": 27.22,
-          "src": "media/slides/ch05_003.webp",
-          "title": "На мосту скрипучая телега с тюками"
-        },
-        {
-          "time": 43.56,
-          "src": "media/slides/ch05_004.webp",
-          "title": "Лукас машет рукой на телегу как на…"
-        },
-        {
-          "time": 51.48,
-          "src": "media/slides/ch05_005.webp",
-          "title": "Лукас поражённо спрашивает"
-        },
-        {
-          "time": 66.24,
-          "src": "media/slides/ch05_006.webp",
-          "title": "Вика неуверенно отвечает"
-        },
-        {
-          "time": 72.43,
-          "src": "media/slides/ch05_007.webp",
-          "title": "Школьный коридор"
-        },
-        {
-          "time": 77.15,
-          "src": "media/slides/ch05_008.webp",
-          "title": "Вика складывает серую дымку обиды в пакет"
-        },
-        {
-          "time": 85.47,
-          "src": "media/slides/ch05_009.webp",
-          "title": "Лукас бойко объясняет"
-        },
-        {
-          "time": 92.46,
-          "src": "media/slides/ch05_010.webp",
-          "title": "Таинственные мусорщики в плащах увозят телеги в…"
-        },
-        {
-          "time": 102.95,
-          "src": "media/slides/ch05_011.webp",
-          "title": "Горожане бросают тюки с чёрным мусором в…"
-        },
-        {
-          "time": 112.45,
-          "src": "media/slides/ch05_012.webp",
-          "title": "Вика с мамой на экскурсии у моря"
-        },
-        {
-          "time": 120.33,
-          "src": "media/slides/ch05_013.webp",
-          "title": "На берег выброшен кит"
-        },
-        {
-          "time": 127.22,
-          "src": "media/slides/ch05_014.webp",
-          "title": "Вика смотрит на далёкий туман и понимает"
-        },
-        {
-          "time": 134.61,
-          "src": "media/slides/ch05_015.webp",
-          "title": "Вика усмехается сама себе"
-        },
-        {
-          "time": 143.07,
-          "src": "media/slides/ch05_016.webp",
-          "title": "Нилс молча идёт по дороге"
-        },
-        {
-          "time": 154.45,
-          "src": "media/slides/ch05_017.webp",
-          "title": "Нилс резко останавливается и строго говорит"
-        },
-        {
-          "time": 172.31,
-          "src": "media/slides/ch05_018.webp",
-          "title": "Вика сердито надувает губы"
-        },
-        {
-          "time": 182.94,
-          "src": "media/slides/ch05_019.webp",
-          "title": "Вика осторожно спрашивает"
-        },
-        {
-          "time": 186.24,
-          "src": "media/slides/ch05_020.webp",
-          "title": "Нилс глухо отвечает"
-        },
-        {
-          "time": 191.8,
-          "src": "media/slides/ch05_021.webp",
-          "title": "У самого дома Нилс останавливается"
-        },
-        {
-          "time": 203.88,
-          "src": "media/slides/ch05_022.webp",
-          "title": "Полное серой дымки обид"
-        },
-        {
-          "time": 212.76,
-          "src": "media/slides/ch05_023.webp",
-          "title": "Чёрный туман медленно наползает на край сказочного…"
-        },
-        {
-          "time": 222.58,
-          "src": "media/slides/ch05_024.webp",
-          "title": "Вика прижимает руку к сердцу"
-        },
-        {
-          "time": 231.93,
-          "src": "media/slides/ch05_025.webp",
-          "title": "Тёмный огонёк в ладонях превращается в яркое…"
-        },
-        {
-          "time": 240.32,
-          "src": "media/slides/ch05_026.webp",
-          "title": "Вика заглядывает в комнату мальчика"
-        },
-        {
-          "time": 246.39,
-          "src": "media/slides/ch05_027.webp",
-          "title": "Библиотека от пола до потолка"
-        },
-        {
-          "time": 255.49,
-          "src": "media/slides/ch05_028.webp",
-          "title": "Нилс стоит в дверях библиотеки"
-        },
-        {
-          "time": 260.74,
-          "src": "media/slides/ch05_029.webp",
-          "title": "Нилс с болью говорит"
-        },
-        {
-          "time": 278.45,
-          "src": "media/slides/ch05_030.webp",
-          "title": "Женщина"
-        },
-        {
-          "time": 284.9,
-          "src": "media/slides/ch05_031.webp",
-          "title": "Она в Ово"
-        },
-        {
-          "time": 292.83,
-          "src": "media/slides/ch05_032.webp",
-          "title": "Вика решительно сжимает кулаки"
-        },
-        {
-          "time": 304.06,
-          "src": "media/slides/ch05_033.webp",
-          "title": "Куриный пирог в глиняной форме"
-        },
-        {
-          "time": 313.93,
-          "src": "media/slides/ch05_034.webp",
-          "title": "Вика с любопытством спрашивает Нилса через стол"
-        },
-        {
-          "time": 320.07,
-          "src": "media/slides/ch05_035.webp",
-          "title": "У него в руках чашка чая"
-        },
-        {
-          "time": 328.33,
-          "src": "media/slides/ch05_036.webp",
-          "title": "Нилс сидит среди мечт"
-        },
-        {
-          "time": 332.77,
-          "src": "media/slides/ch05_037.webp",
-          "title": "Нилс снимает пенсне и смущённо протирает его"
-        },
-        {
-          "time": 340.67,
-          "src": "media/slides/ch05_038.webp",
-          "title": "Вика горячо вскакивает со стула"
-        },
-        {
-          "time": 350.65,
-          "src": "media/slides/ch05_039.webp",
-          "title": "Нилс грустно усмехается"
-        },
-        {
-          "time": 351.87,
-          "src": "media/slides/ch05_040.webp",
-          "title": "Маленькая фигура снова и снова стучит в…"
-        },
-        {
-          "time": 366.29,
-          "src": "media/slides/ch05_041.webp",
-          "title": "Вика уверенно говорит"
-        },
-        {
-          "time": 375.43,
-          "src": "media/slides/ch05_042.webp",
-          "title": "Вика смотрит на него упрямо"
-        },
-        {
-          "time": 381.32,
-          "src": "media/slides/ch05_043.webp",
-          "title": "Вика смотрит в окно на ночные холмы…"
-        },
-        {
-          "time": 387.22,
-          "src": "media/slides/ch05_044.webp",
-          "title": "Мечта о будущем"
-        },
-        {
-          "time": 397.11,
-          "src": "media/slides/ch05_045.webp",
-          "title": "Нилс с плотно сжатыми челюстями"
-        },
-        {
-          "time": 412.35,
-          "src": "media/slides/ch05_046.webp",
-          "title": "На одной чаше закрытое ведро с серой…"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c09_ch05_0",
-          "shortsCode": "Круг 9",
-          "time": 204.08,
-          "question": "Можно ли выбросить плохое — и куда оно денется?",
-          "anchor": "Давайте остановимся здесь. В Ово обиду можно сложить в ведро",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c10_ch05_0",
-          "shortsCode": "Круг 10",
-          "time": 397.31,
-          "question": "Прав ли критик: «безотходное производство» Нилса учит подавлять чувства?",
-          "anchor": "Есть читатели, которым этот ответ Нилса не нравится. «Безотходное производство»",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 37.77,
+     "src": "media/slides/ch00_006.webp",
+     "title": "Вика читает книжку на скамейке заброшенной автобусной…"
     },
     {
-      "id": "ch06",
-      "number": 6,
-      "title": "Раздел 6. Конфитюрная фреи Греты",
-      "shortTitle": "Конфитюрная фреи Греты",
-      "duration": 532.72,
-      "audio": "media/chapters/ch06.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch06_001.webp",
-          "title": "Сиреневая дымка над холмами"
-        },
-        {
-          "time": 3.3,
-          "src": "media/slides/ch06_002.webp",
-          "title": "Нилс посыпает мисочки мечт засушенным вниманием из…"
-        },
-        {
-          "time": 15.6,
-          "src": "media/slides/ch06_003.webp",
-          "title": "Лукас заговорщицки шепчет на кухне"
-        },
-        {
-          "time": 22.57,
-          "src": "media/slides/ch06_004.webp",
-          "title": "Лукас смущённо разглядывает носки ботинок"
-        },
-        {
-          "time": 37.18,
-          "src": "media/slides/ch06_005.webp",
-          "title": "Оладьи на тарелках"
-        },
-        {
-          "time": 40.35,
-          "src": "media/slides/ch06_006.webp",
-          "title": "На ветвях сада висят стеклянные колбочки"
-        },
-        {
-          "time": 51.41,
-          "src": "media/slides/ch06_007.webp",
-          "title": "Нилс поверх пенсне смотрит на ребят и…"
-        },
-        {
-          "time": 61.9,
-          "src": "media/slides/ch06_008.webp",
-          "title": "Вика у стены тумана"
-        },
-        {
-          "time": 75.01,
-          "src": "media/slides/ch06_009.webp",
-          "title": "Но взгляд упрямый"
-        },
-        {
-          "time": 80.58,
-          "src": "media/slides/ch06_010.webp",
-          "title": "Вика думает о маме"
-        },
-        {
-          "time": 90.97,
-          "src": "media/slides/ch06_011.webp",
-          "title": "Вика смеётся над колесипедом"
-        },
-        {
-          "time": 102.32,
-          "src": "media/slides/ch06_012.webp",
-          "title": "Вика примирительно объясняет"
-        },
-        {
-          "time": 118.01,
-          "src": "media/slides/ch06_013.webp",
-          "title": "Ово на второй взгляд"
-        },
-        {
-          "time": 132.59,
-          "src": "media/slides/ch06_014.webp",
-          "title": "Витрина с баночками"
-        },
-        {
-          "time": 140.42,
-          "src": "media/slides/ch06_015.webp",
-          "title": "Полки с разноцветными баночками"
-        },
-        {
-          "time": 158.28,
-          "src": "media/slides/ch06_016.webp",
-          "title": "Грета радушно встречает ребят"
-        },
-        {
-          "time": 172.18,
-          "src": "media/slides/ch06_017.webp",
-          "title": "Вика пробует варенье"
-        },
-        {
-          "time": 179.65,
-          "src": "media/slides/ch06_018.webp",
-          "title": "Забирая ложечку"
-        },
-        {
-          "time": 183.64,
-          "src": "media/slides/ch06_019.webp",
-          "title": "Грета изумлённо всплёскивает руками"
-        },
-        {
-          "time": 193.14,
-          "src": "media/slides/ch06_020.webp",
-          "title": "Грета достаёт серебряные щипчики и фарфоровую мисочку"
-        },
-        {
-          "time": 205.82,
-          "src": "media/slides/ch06_021.webp",
-          "title": "Грета щёлкает щипчиками у головы Вики"
-        },
-        {
-          "time": 211.62,
-          "src": "media/slides/ch06_022.webp",
-          "title": "Старинный осенний парк горит красным и золотым"
-        },
-        {
-          "time": 226.78,
-          "src": "media/slides/ch06_023.webp",
-          "title": "Вика удивлённо смотрит на картинку осеннего парка…"
-        },
-        {
-          "time": 244.96,
-          "src": "media/slides/ch06_024.webp",
-          "title": "Тот же осенний парк"
-        },
-        {
-          "time": 259.06,
-          "src": "media/slides/ch06_025.webp",
-          "title": "Вика смотрит на осенний листок в ладони"
-        },
-        {
-          "time": 267.48,
-          "src": "media/slides/ch06_026.webp",
-          "title": "Грета варит новое варенье"
-        },
-        {
-          "time": 284.18,
-          "src": "media/slides/ch06_027.webp",
-          "title": "Грета роняет серебряные щипчики"
-        },
-        {
-          "time": 292.05,
-          "src": "media/slides/ch06_028.webp",
-          "title": "В дверях юноша-темноход"
-        },
-        {
-          "time": 306.8,
-          "src": "media/slides/ch06_029.webp",
-          "title": "Маркус ровно говорит"
-        },
-        {
-          "time": 319.16,
-          "src": "media/slides/ch06_030.webp",
-          "title": "Девушка с зелёными глазами и веснушками машет…"
-        },
-        {
-          "time": 332.62,
-          "src": "media/slides/ch06_031.webp",
-          "title": "Грета плачет в передник в горошек"
-        },
-        {
-          "time": 342.99,
-          "src": "media/slides/ch06_032.webp",
-          "title": "В лавку входит мэр"
-        },
-        {
-          "time": 355.6,
-          "src": "media/slides/ch06_033.webp",
-          "title": "Мэр важно поднимает палец"
-        },
-        {
-          "time": 369.59,
-          "src": "media/slides/ch06_034.webp",
-          "title": "Грета тихо шепчет"
-        },
-        {
-          "time": 383.04,
-          "src": "media/slides/ch06_035.webp",
-          "title": "Мэр тяжело смотрит на темнохода"
-        },
-        {
-          "time": 393.9,
-          "src": "media/slides/ch06_036.webp",
-          "title": "Маркус спокойно отвечает"
-        },
-        {
-          "time": 400.68,
-          "src": "media/slides/ch06_037.webp",
-          "title": "Мэр грозит пальцем"
-        },
-        {
-          "time": 406.84,
-          "src": "media/slides/ch06_038.webp",
-          "title": "Маркус усмехается с вызовом"
-        },
-        {
-          "time": 415.85,
-          "src": "media/slides/ch06_039.webp",
-          "title": "Мэр побагровел и раздулся над тугим воротничком"
-        },
-        {
-          "time": 420.08,
-          "src": "media/slides/ch06_040.webp",
-          "title": "Маркус пожимает плечами и выходит на улицу"
-        },
-        {
-          "time": 427.59,
-          "src": "media/slides/ch06_041.webp",
-          "title": "Мэр как ни в чём не бывало…"
-        },
-        {
-          "time": 442.47,
-          "src": "media/slides/ch06_042.webp",
-          "title": "Вика заученно отвечает мэру"
-        },
-        {
-          "time": 448.79,
-          "src": "media/slides/ch06_043.webp",
-          "title": "Грета бормочет ему вслед"
-        },
-        {
-          "time": 458.07,
-          "src": "media/slides/ch06_044.webp",
-          "title": "Грета просит ребят догнать темнохода"
-        },
-        {
-          "time": 462.54,
-          "src": "media/slides/ch06_045.webp",
-          "title": "Темноход и Нилс"
-        },
-        {
-          "time": 473.17,
-          "src": "media/slides/ch06_046.webp",
-          "title": "Стена тумана шевелится"
-        },
-        {
-          "time": 481.77,
-          "src": "media/slides/ch06_047.webp",
-          "title": "Дома её подравнивают по линейке"
-        },
-        {
-          "time": 496.2,
-          "src": "media/slides/ch06_048.webp",
-          "title": "Тихая улочка с петуниями на балкончиках"
-        },
-        {
-          "time": 505.8,
-          "src": "media/slides/ch06_049.webp",
-          "title": "Чёрная кошка перебегает мостовую перед Викой"
-        },
-        {
-          "time": 510.6,
-          "src": "media/slides/ch06_050.webp",
-          "title": "Сквер с восемью клумбами и фонтаном"
-        },
-        {
-          "time": 522.36,
-          "src": "media/slides/ch06_051.webp",
-          "title": "Маркус резко поворачивается к Вике"
-        },
-        {
-          "time": 528.32,
-          "src": "media/slides/ch06_052.webp",
-          "title": "Вика вежливо подходит"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c11_ch06_0",
-          "shortsCode": "Круг 11",
-          "time": 259.26,
-          "question": "Почему Грета взяла самое обычное воспоминание?",
-          "anchor": "Вика умеет различать. Она видит мечты и чувствует запахи чувств.",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c12_ch06_0",
-          "shortsCode": "Круг 12",
-          "time": 462.74,
-          "question": "Почему Восьмирье начинает меняться, когда в нём появляется Вика?",
-          "anchor": "Вспомните круг восемь: над тем, кто видит больше, смеются, а",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 43.65,
+     "src": "media/slides/ch00_007.webp",
+     "title": "Вика на пороге дома смотрит на закат"
     },
     {
-      "id": "ch07",
-      "number": 7,
-      "title": "Раздел 7. Цена",
-      "shortTitle": "Цена",
-      "duration": 435.66,
-      "audio": "media/chapters/ch07.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch07_001.webp",
-          "title": "Маркус пересаживается на скамейку в сквере с…"
-        },
-        {
-          "time": 15.24,
-          "src": "media/slides/ch07_002.webp",
-          "title": "Маркус ровно объясняет"
-        },
-        {
-          "time": 33.02,
-          "src": "media/slides/ch07_003.webp",
-          "title": "Вика умоляюще просит"
-        },
-        {
-          "time": 42.02,
-          "src": "media/slides/ch07_004.webp",
-          "title": "Вика упрямо спорит"
-        },
-        {
-          "time": 53.11,
-          "src": "media/slides/ch07_005.webp",
-          "title": "Луч солнца из-за крыш касается кулона на…"
-        },
-        {
-          "time": 60.08,
-          "src": "media/slides/ch07_006.webp",
-          "title": "Маркус пристально смотрит на кулон"
-        },
-        {
-          "time": 73.02,
-          "src": "media/slides/ch07_007.webp",
-          "title": "В сквер вбегает запыхавшийся Лукас"
-        },
-        {
-          "time": 76.83,
-          "src": "media/slides/ch07_008.webp",
-          "title": "Лукас поперхнулся"
-        },
-        {
-          "time": 98.94,
-          "src": "media/slides/ch07_009.webp",
-          "title": "Маркус с хищным любопытством расспрашивает"
-        },
-        {
-          "time": 110.55,
-          "src": "media/slides/ch07_010.webp",
-          "title": "Маркус холодно называет цену"
-        },
-        {
-          "time": 127.71,
-          "src": "media/slides/ch07_011.webp",
-          "title": "Лукас стоит с открытым ртом"
-        },
-        {
-          "time": 136.36,
-          "src": "media/slides/ch07_012.webp",
-          "title": "Из рюкзака высовывает мордочку Ванилька"
-        },
-        {
-          "time": 141.23,
-          "src": "media/slides/ch07_013.webp",
-          "title": "Лицо Маркуса вдруг смягчается"
-        },
-        {
-          "time": 146.27,
-          "src": "media/slides/ch07_014.webp",
-          "title": "Вика держит Ванильку"
-        },
-        {
-          "time": 153.45,
-          "src": "media/slides/ch07_015.webp",
-          "title": "Маркус тихо переспрашивает"
-        },
-        {
-          "time": 154.59,
-          "src": "media/slides/ch07_016.webp",
-          "title": "Ванилька прищурилась и смотрит на Маркуса"
-        },
-        {
-          "time": 172.51,
-          "src": "media/slides/ch07_017.webp",
-          "title": "Маркус решительно поднимается со скамейки"
-        },
-        {
-          "time": 182.55,
-          "src": "media/slides/ch07_018.webp",
-          "title": "Вика ахает и прижимает Ванильку к себе"
-        },
-        {
-          "time": 183.97,
-          "src": "media/slides/ch07_019.webp",
-          "title": "Маркус холодно ставит условие и уходит прочь…"
-        },
-        {
-          "time": 196.88,
-          "src": "media/slides/ch07_020.webp",
-          "title": "На одной чаше Ванилька"
-        },
-        {
-          "time": 211.46,
-          "src": "media/slides/ch07_021.webp",
-          "title": "Спальня под крышей"
-        },
-        {
-          "time": 222.51,
-          "src": "media/slides/ch07_022.webp",
-          "title": "Ванилька перевернулась на спинку и подставила животик"
-        },
-        {
-          "time": 232.71,
-          "src": "media/slides/ch07_023.webp",
-          "title": "Нилс в дверях спальни мягко говорит"
-        },
-        {
-          "time": 241.84,
-          "src": "media/slides/ch07_024.webp",
-          "title": "Нилс протягивает кожаный мешочек с золотыми монетами"
-        },
-        {
-          "time": 252.87,
-          "src": "media/slides/ch07_025.webp",
-          "title": "Вика склонилась над Ванилькой"
-        },
-        {
-          "time": 261.0,
-          "src": "media/slides/ch07_026.webp",
-          "title": "Суп с клёцками и рыбный пирог"
-        },
-        {
-          "time": 277.19,
-          "src": "media/slides/ch07_027.webp",
-          "title": "Нилс и Лукас подались вперёд с горящими…"
-        },
-        {
-          "time": 280.73,
-          "src": "media/slides/ch07_028.webp",
-          "title": "Над столом парят видения её мира"
-        },
-        {
-          "time": 292.37,
-          "src": "media/slides/ch07_029.webp",
-          "title": "Вика будто впервые видит свой Кристаллинск"
-        },
-        {
-          "time": 303.72,
-          "src": "media/slides/ch07_030.webp",
-          "title": "Лукас недоверчиво и обиженно отмахивается"
-        },
-        {
-          "time": 320.42,
-          "src": "media/slides/ch07_031.webp",
-          "title": "Вика горячо возражает"
-        },
-        {
-          "time": 336.44,
-          "src": "media/slides/ch07_032.webp",
-          "title": "Нилс добродушно рассказывает"
-        },
-        {
-          "time": 355.1,
-          "src": "media/slides/ch07_033.webp",
-          "title": "Вика и Нилс смеются"
-        },
-        {
-          "time": 360.64,
-          "src": "media/slides/ch07_034.webp",
-          "title": "Трещат дрова"
-        },
-        {
-          "time": 371.73,
-          "src": "media/slides/ch07_035.webp",
-          "title": "Кукушка в часах"
-        },
-        {
-          "time": 380.3,
-          "src": "media/slides/ch07_036.webp",
-          "title": "Лукас серьёзно и проникновенно говорит дяде"
-        },
-        {
-          "time": 394.7,
-          "src": "media/slides/ch07_037.webp",
-          "title": "Нилс строго смотрит на племянника"
-        },
-        {
-          "time": 403.99,
-          "src": "media/slides/ch07_038.webp",
-          "title": "Люди проходят между Осколками по светящимся тропам…"
-        },
-        {
-          "time": 412.45,
-          "src": "media/slides/ch07_039.webp",
-          "title": "На разных Осколках люди обнимают давно потерянных…"
-        },
-        {
-          "time": 420.45,
-          "src": "media/slides/ch07_040.webp",
-          "title": "Нилс растерянно смотрит вслед уходящему Лукасу"
-        },
-        {
-          "time": 426.33,
-          "src": "media/slides/ch07_041.webp",
-          "title": "Вика поднимается по лестнице писать письмо тёте"
-        }
-      ],
-      "questions": [],
-      "circles": []
+     "time": 52.85,
+     "src": "media/slides/ch00_008.webp",
+     "title": "Худой мужчина в белой рубашке с кружевными…"
     },
     {
-      "id": "ch08",
-      "number": 8,
-      "title": "Раздел 8. Тайные констебли",
-      "shortTitle": "Тайные констебли",
-      "duration": 446.85,
-      "audio": "media/chapters/ch08.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch08_001.webp",
-          "title": "Утро в приюте"
-        },
-        {
-          "time": 10.98,
-          "src": "media/slides/ch08_002.webp",
-          "title": "Вика помогает Нилсу резать овощи"
-        },
-        {
-          "time": 24.34,
-          "src": "media/slides/ch08_003.webp",
-          "title": "Нилс откладывает нож"
-        },
-        {
-          "time": 28.7,
-          "src": "media/slides/ch08_004.webp",
-          "title": "Вика с любопытством спрашивает"
-        },
-        {
-          "time": 35.95,
-          "src": "media/slides/ch08_005.webp",
-          "title": "Лукас врывается в дом как ураган"
-        },
-        {
-          "time": 41.57,
-          "src": "media/slides/ch08_006.webp",
-          "title": "Лукас выпаливает новость"
-        },
-        {
-          "time": 50.42,
-          "src": "media/slides/ch08_007.webp",
-          "title": "Таинственные фигуры в высоких шапках-касках появляются на…"
-        },
-        {
-          "time": 60.82,
-          "src": "media/slides/ch08_008.webp",
-          "title": "Констебли уводят горожанина"
-        },
-        {
-          "time": 68.26,
-          "src": "media/slides/ch08_009.webp",
-          "title": "Вика чмокает Нилса в щёку и убегает…"
-        },
-        {
-          "time": 80.42,
-          "src": "media/slides/ch08_010.webp",
-          "title": "Нилс один на крыльце машет вслед"
-        },
-        {
-          "time": 95.52,
-          "src": "media/slides/ch08_011.webp",
-          "title": "У городских ворот толпа осаждает Маркуса"
-        },
-        {
-          "time": 110.25,
-          "src": "media/slides/ch08_012.webp",
-          "title": "Двое мужчин шепчутся в стороне"
-        },
-        {
-          "time": 126.14,
-          "src": "media/slides/ch08_013.webp",
-          "title": "Сложив ладони рупором"
-        },
-        {
-          "time": 128.96,
-          "src": "media/slides/ch08_014.webp",
-          "title": "Маркус сгребает письма в сумку и бежит…"
-        },
-        {
-          "time": 133.26,
-          "src": "media/slides/ch08_015.webp",
-          "title": "Трое на вершине холма переводят дыхание"
-        },
-        {
-          "time": 138.5,
-          "src": "media/slides/ch08_016.webp",
-          "title": "Маркус сухо говорит"
-        },
-        {
-          "time": 154.6,
-          "src": "media/slides/ch08_017.webp",
-          "title": "Рюкзак шевелится"
-        },
-        {
-          "time": 159.47,
-          "src": "media/slides/ch08_018.webp",
-          "title": "Вика протягивает мешочек с золотыми"
-        },
-        {
-          "time": 163.86,
-          "src": "media/slides/ch08_019.webp",
-          "title": "Отводя мешочек рукой"
-        },
-        {
-          "time": 168.0,
-          "src": "media/slides/ch08_020.webp",
-          "title": "Лукас торопливо уговаривает"
-        },
-        {
-          "time": 173.2,
-          "src": "media/slides/ch08_021.webp",
-          "title": "Сквозь зубы"
-        },
-        {
-          "time": 177.67,
-          "src": "media/slides/ch08_022.webp",
-          "title": "На дальних холмах фигуры в тёмных сюртуках…"
-        },
-        {
-          "time": 183.79,
-          "src": "media/slides/ch08_023.webp",
-          "title": "Коротко говорит ребятам бежать"
-        },
-        {
-          "time": 187.63,
-          "src": "media/slides/ch08_024.webp",
-          "title": "Лукас хитро ставит условие"
-        },
-        {
-          "time": 201.77,
-          "src": "media/slides/ch08_025.webp",
-          "title": "Маркус усмехается и пожимает руку Лукасу"
-        },
-        {
-          "time": 207.47,
-          "src": "media/slides/ch08_026.webp",
-          "title": "Ванилька на ладони"
-        },
-        {
-          "time": 222.65,
-          "src": "media/slides/ch08_027.webp",
-          "title": "Маркус смотрит на Ванильку с непонятной тоской"
-        },
-        {
-          "time": 232.77,
-          "src": "media/slides/ch08_028.webp",
-          "title": "Вика держит Ванильку у сердца"
-        },
-        {
-          "time": 243.43,
-          "src": "media/slides/ch08_029.webp",
-          "title": "Лукас ведёт их едва заметной тропой через…"
-        },
-        {
-          "time": 255.36,
-          "src": "media/slides/ch08_030.webp",
-          "title": "Стена Тумарья колышется сильнее обычного"
-        },
-        {
-          "time": 263.24,
-          "src": "media/slides/ch08_031.webp",
-          "title": "Маркус напряжённо всматривается в туман"
-        },
-        {
-          "time": 268.77,
-          "src": "media/slides/ch08_032.webp",
-          "title": "Вика отдаёт письмо и золотые"
-        },
-        {
-          "time": 276.68,
-          "src": "media/slides/ch08_033.webp",
-          "title": "Трое прячутся под корнями огромного дуба"
-        },
-        {
-          "time": 287.23,
-          "src": "media/slides/ch08_034.webp",
-          "title": "Мимо проходят констебли в чёрных сюртуках с…"
-        },
-        {
-          "time": 299.25,
-          "src": "media/slides/ch08_035.webp",
-          "title": "Констебль слушает голос из своей шапки-каски"
-        },
-        {
-          "time": 322.63,
-          "src": "media/slides/ch08_036.webp",
-          "title": "Вика под корнями дуба похолодела"
-        },
-        {
-          "time": 328.77,
-          "src": "media/slides/ch08_037.webp",
-          "title": "Вика испуганно спрашивает у Маркуса"
-        },
-        {
-          "time": 331.99,
-          "src": "media/slides/ch08_038.webp",
-          "title": "Маркус нехотя отвечает"
-        },
-        {
-          "time": 340.55,
-          "src": "media/slides/ch08_039.webp",
-          "title": "Вика в отчаянии"
-        },
-        {
-          "time": 344.62,
-          "src": "media/slides/ch08_040.webp",
-          "title": "Кулон на шнурке светится в полутьме леса"
-        },
-        {
-          "time": 356.96,
-          "src": "media/slides/ch08_041.webp",
-          "title": "Маркус холодно уходит к стене тумана"
-        },
-        {
-          "time": 364.61,
-          "src": "media/slides/ch08_042.webp",
-          "title": "Вика отчаянно кричит ему вслед"
-        },
-        {
-          "time": 370.39,
-          "src": "media/slides/ch08_043.webp",
-          "title": "Маркус жёстко оборачивается с насмешкой"
-        },
-        {
-          "time": 383.93,
-          "src": "media/slides/ch08_044.webp",
-          "title": "Ванилька выбирается на плечо Вики и чирлыкает"
-        },
-        {
-          "time": 395.47,
-          "src": "media/slides/ch08_045.webp",
-          "title": "Как по команде «стоп»"
-        },
-        {
-          "time": 405.23,
-          "src": "media/slides/ch08_046.webp",
-          "title": "Маркус растерянно говорит"
-        },
-        {
-          "time": 407.47,
-          "src": "media/slides/ch08_047.webp",
-          "title": "Из-за деревьев выскакивают констебли со свистками"
-        },
-        {
-          "time": 411.86,
-          "src": "media/slides/ch08_048.webp",
-          "title": "Маркус бежит к стене тумана"
-        },
-        {
-          "time": 418.44,
-          "src": "media/slides/ch08_049.webp",
-          "title": "Она прижимает Ванильку к груди и бежит…"
-        },
-        {
-          "time": 429.4,
-          "src": "media/slides/ch08_050.webp",
-          "title": "Маркус на полном ходу влетает в туман…"
-        },
-        {
-          "time": 435.98,
-          "src": "media/slides/ch08_051.webp",
-          "title": "За ней мчится Лукас"
-        },
-        {
-          "time": 441.68,
-          "src": "media/slides/ch08_052.webp",
-          "title": "Вика зажмурилась и влетает в стену чёрного…"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c13_ch08_0",
-          "shortsCode": "Круг 13",
-          "time": 207.67,
-          "question": "Чем платить за мечту — вниманием или ею самой?",
-          "anchor": "Остановимся. Мечте нужно только внимание — и Нилс добавил, что",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 56.68,
+     "src": "media/slides/ch00_009.webp",
+     "title": "Полки с банками варенья"
     },
     {
-      "id": "ch09",
-      "number": 9,
-      "title": "Раздел 9. Тумарье",
-      "shortTitle": "Тумарье",
-      "duration": 516.82,
-      "audio": "media/chapters/ch09.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch09_001.webp",
-          "title": "Тьма тумана обрушивается на Вику"
-        },
-        {
-          "time": 4.86,
-          "src": "media/slides/ch09_002.webp",
-          "title": "Школьный спортзал"
-        },
-        {
-          "time": 13.61,
-          "src": "media/slides/ch09_003.webp",
-          "title": "В тёмном тумане Вика выпрямляется и глубоко…"
-        },
-        {
-          "time": 27.88,
-          "src": "media/slides/ch09_004.webp",
-          "title": "Тёмный пыльный чулан"
-        },
-        {
-          "time": 41.6,
-          "src": "media/slides/ch09_005.webp",
-          "title": "Вика в чулане вдруг поднимает голову"
-        },
-        {
-          "time": 54.08,
-          "src": "media/slides/ch09_006.webp",
-          "title": "По стеклу ползут капли дождя"
-        },
-        {
-          "time": 73.56,
-          "src": "media/slides/ch09_007.webp",
-          "title": "Ванилька шевелится на руках"
-        },
-        {
-          "time": 78.49,
-          "src": "media/slides/ch09_008.webp",
-          "title": "Кулон на груди Вики сияет"
-        },
-        {
-          "time": 92.86,
-          "src": "media/slides/ch09_009.webp",
-          "title": "Вика зовёт в тумане"
-        },
-        {
-          "time": 94.84,
-          "src": "media/slides/ch09_010.webp",
-          "title": "Туман снова сомкнулся"
-        },
-        {
-          "time": 107.75,
-          "src": "media/slides/ch09_011.webp",
-          "title": "Ванилька расправляет крылья и улетает в туман"
-        },
-        {
-          "time": 112.92,
-          "src": "media/slides/ch09_012.webp",
-          "title": "Вика сидит на земле в тумане и…"
-        },
-        {
-          "time": 118.75,
-          "src": "media/slides/ch09_013.webp",
-          "title": "Чужое воспоминание бледной картинкой"
-        },
-        {
-          "time": 125.7,
-          "src": "media/slides/ch09_014.webp",
-          "title": "Силуэт взрослого мужчины выставляет щенка за дверь…"
-        },
-        {
-          "time": 133.12,
-          "src": "media/slides/ch09_015.webp",
-          "title": "Ванилька возвращается на плечо Вики и громко…"
-        },
-        {
-          "time": 138.73,
-          "src": "media/slides/ch09_016.webp",
-          "title": "Вика поднимается на ноги"
-        },
-        {
-          "time": 158.66,
-          "src": "media/slides/ch09_017.webp",
-          "title": "В котором плавают десятки бледных чужих картинок-воспоминаний"
-        },
-        {
-          "time": 173.22,
-          "src": "media/slides/ch09_018.webp",
-          "title": "Вика держит в одной руке тёплый свой…"
-        },
-        {
-          "time": 189.26,
-          "src": "media/slides/ch09_019.webp",
-          "title": "Из тумана к Вике протягивается рука и…"
-        },
-        {
-          "time": 191.63,
-          "src": "media/slides/ch09_020.webp",
-          "title": "Маркус крепко держит Вику за руку в…"
-        },
-        {
-          "time": 193.25,
-          "src": "media/slides/ch09_021.webp",
-          "title": "Вика останавливается и упирается"
-        },
-        {
-          "time": 199.76,
-          "src": "media/slides/ch09_022.webp",
-          "title": "Свет Ванильки выхватывает из тумана Лукаса"
-        },
-        {
-          "time": 211.89,
-          "src": "media/slides/ch09_023.webp",
-          "title": "Маркус раздражённо объясняет"
-        },
-        {
-          "time": 229.07,
-          "src": "media/slides/ch09_024.webp",
-          "title": "Вика отчаянно сжимает кулаки"
-        },
-        {
-          "time": 231.79,
-          "src": "media/slides/ch09_025.webp",
-          "title": "Маркус холодно и жёстко говорит"
-        },
-        {
-          "time": 239.11,
-          "src": "media/slides/ch09_026.webp",
-          "title": "Трое в тумане"
-        },
-        {
-          "time": 259.19,
-          "src": "media/slides/ch09_027.webp",
-          "title": "Маленькая фигурка на краю пропасти в тумане"
-        },
-        {
-          "time": 269.95,
-          "src": "media/slides/ch09_028.webp",
-          "title": "Вика решительно поворачивается к Лукасу"
-        },
-        {
-          "time": 273.1,
-          "src": "media/slides/ch09_029.webp",
-          "title": "Маркус сердито всплёскивает руками"
-        },
-        {
-          "time": 287.28,
-          "src": "media/slides/ch09_030.webp",
-          "title": "Вика со злостью выпрямляется"
-        },
-        {
-          "time": 299.99,
-          "src": "media/slides/ch09_031.webp",
-          "title": "Вика с упрямо сжатыми губами"
-        },
-        {
-          "time": 307.11,
-          "src": "media/slides/ch09_032.webp",
-          "title": "Маркус угрожающе делает шаг прочь"
-        },
-        {
-          "time": 310.16,
-          "src": "media/slides/ch09_033.webp",
-          "title": "Вика спокойно смотрит на Маркуса"
-        },
-        {
-          "time": 316.72,
-          "src": "media/slides/ch09_034.webp",
-          "title": "Вика тянет Лукаса за безвольную руку"
-        },
-        {
-          "time": 338.91,
-          "src": "media/slides/ch09_035.webp",
-          "title": "Вика обеими руками тащит Лукаса"
-        },
-        {
-          "time": 355.56,
-          "src": "media/slides/ch09_036.webp",
-          "title": "Лукас делает первый шаг"
-        },
-        {
-          "time": 360.28,
-          "src": "media/slides/ch09_037.webp",
-          "title": "Вика хрипло просит Маркуса вести"
-        },
-        {
-          "time": 361.68,
-          "src": "media/slides/ch09_038.webp",
-          "title": "Маркус ведёт за руку Вику"
-        },
-        {
-          "time": 377.88,
-          "src": "media/slides/ch09_039.webp",
-          "title": "В тумане рядом бредёт бледная стонущая тень…"
-        },
-        {
-          "time": 389.76,
-          "src": "media/slides/ch09_040.webp",
-          "title": "Вика шёпотом спрашивает"
-        },
-        {
-          "time": 395.01,
-          "src": "media/slides/ch09_041.webp",
-          "title": "Маркус равнодушно отвечает"
-        },
-        {
-          "time": 400.91,
-          "src": "media/slides/ch09_042.webp",
-          "title": "Вика в сердцах кричит на Маркуса"
-        },
-        {
-          "time": 413.25,
-          "src": "media/slides/ch09_043.webp",
-          "title": "Вика из последних сил держит руку Лукаса"
-        },
-        {
-          "time": 433.05,
-          "src": "media/slides/ch09_044.webp",
-          "title": "На глазах Вики слёзы"
-        },
-        {
-          "time": 438.71,
-          "src": "media/slides/ch09_045.webp",
-          "title": "Из тумана выступает огромный рычащий бультерьер"
-        },
-        {
-          "time": 449.31,
-          "src": "media/slides/ch09_046.webp",
-          "title": "Вместо страха в Вике вспыхивает злость"
-        },
-        {
-          "time": 458.91,
-          "src": "media/slides/ch09_047.webp",
-          "title": "Вика громко и уверенно кричит на тёмного…"
-        },
-        {
-          "time": 461.69,
-          "src": "media/slides/ch09_048.webp",
-          "title": "Тёмный пёс рассыпается"
-        },
-        {
-          "time": 467.86,
-          "src": "media/slides/ch09_049.webp",
-          "title": "Вика падает без сил"
-        },
-        {
-          "time": 479.18,
-          "src": "media/slides/ch09_050.webp",
-          "title": "Воспоминание первой главы"
-        },
-        {
-          "time": 493.76,
-          "src": "media/slides/ch09_051.webp",
-          "title": "Маленькая Вика бросается на Кольку"
-        },
-        {
-          "time": 503.48,
-          "src": "media/slides/ch09_052.webp",
-          "title": "Мусорное ведро Ово с серой дымкой"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c14_ch09_0",
-          "shortsCode": "Круг 14",
-          "time": 158.86,
-          "question": "Почему в Тумарье чужая боль кажется своей?",
-          "anchor": "Посмотрите, чем страшно Тумарье. Не чудовищами. Оно подсовывает чужую боль,",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c15_ch09_0",
-          "shortsCode": "Круг 15",
-          "time": 239.31,
-          "question": "Бросить Лукаса или пропасть втроём?",
-          "anchor": "Вот оно, дно. Маркус говорит правду: двоих не вытянуть. Лукас",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c16_ch09_0",
-          "shortsCode": "Круг 16",
-          "time": 479.38,
-          "question": "Почему Тумарье послало Вике Рафа — и почему её спасла злость?",
-          "anchor": "Помните? В первой главе тот же Раф рылся в её",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 60.98,
+     "src": "media/slides/ch00_010.webp",
+     "title": "Живая стена чёрного тумана поднимается до неба…"
     },
     {
-      "id": "ch10",
-      "number": 10,
-      "title": "Раздел 10. Куидам",
-      "shortTitle": "Куидам",
-      "duration": 295.59,
-      "audio": "media/chapters/ch10.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch10_001.webp",
-          "title": "Яркий солнечный свет"
-        },
-        {
-          "time": 3.84,
-          "src": "media/slides/ch10_002.webp",
-          "title": "Вика лежит на песке у моря"
-        },
-        {
-          "time": 17.12,
-          "src": "media/slides/ch10_003.webp",
-          "title": "Вика садится и видит Лукаса рядом"
-        },
-        {
-          "time": 27.52,
-          "src": "media/slides/ch10_004.webp",
-          "title": "Глаза смотрят в никуда"
-        },
-        {
-          "time": 34.95,
-          "src": "media/slides/ch10_005.webp",
-          "title": "Маркус шлёпает Лукаса по щекам и щёлкает…"
-        },
-        {
-          "time": 41.46,
-          "src": "media/slides/ch10_006.webp",
-          "title": "Маркус зажимает Лукасу нос и дёргает за…"
-        },
-        {
-          "time": 48.43,
-          "src": "media/slides/ch10_007.webp",
-          "title": "Лукас обхватил колени и раскачивается"
-        },
-        {
-          "time": 54.66,
-          "src": "media/slides/ch10_008.webp",
-          "title": "Маркус устало объясняет"
-        },
-        {
-          "time": 74.55,
-          "src": "media/slides/ch10_009.webp",
-          "title": "Вика с отчаянием спрашивает"
-        },
-        {
-          "time": 77.15,
-          "src": "media/slides/ch10_010.webp",
-          "title": "Маркус неожиданно мягко говорит"
-        },
-        {
-          "time": 95.55,
-          "src": "media/slides/ch10_011.webp",
-          "title": "Вика трясёт Лукаса за плечо и горячо…"
-        },
-        {
-          "time": 106.65,
-          "src": "media/slides/ch10_012.webp",
-          "title": "Лукас перестаёт раскачиваться и медленно отпускает колени"
-        },
-        {
-          "time": 112.57,
-          "src": "media/slides/ch10_013.webp",
-          "title": "Лукас жалобно стонет"
-        },
-        {
-          "time": 119.6,
-          "src": "media/slides/ch10_014.webp",
-          "title": "Вика держит его за плечи"
-        },
-        {
-          "time": 123.98,
-          "src": "media/slides/ch10_015.webp",
-          "title": "Маркус невозмутимо пожимает плечами"
-        },
-        {
-          "time": 132.04,
-          "src": "media/slides/ch10_016.webp",
-          "title": "Вика уговаривает Лукаса"
-        },
-        {
-          "time": 142.02,
-          "src": "media/slides/ch10_017.webp",
-          "title": "Лукас сидит на скале над морем"
-        },
-        {
-          "time": 162.04,
-          "src": "media/slides/ch10_018.webp",
-          "title": "Трое поднимаются по длинной каменной лестнице с…"
-        },
-        {
-          "time": 167.66,
-          "src": "media/slides/ch10_019.webp",
-          "title": "Куидам на вершине скалы"
-        },
-        {
-          "time": 178.91,
-          "src": "media/slides/ch10_020.webp",
-          "title": "Загораются фонари"
-        },
-        {
-          "time": 192.68,
-          "src": "media/slides/ch10_021.webp",
-          "title": "Маркус уверенно ведёт их по улицам Куидама"
-        },
-        {
-          "time": 197.61,
-          "src": "media/slides/ch10_022.webp",
-          "title": "Маркус говорит с лавочником в полупустом магазинчике"
-        },
-        {
-          "time": 203.88,
-          "src": "media/slides/ch10_023.webp",
-          "title": "Низкая башня Белого маяка с круглой крышей…"
-        },
-        {
-          "time": 210.61,
-          "src": "media/slides/ch10_024.webp",
-          "title": "Вика у двери"
-        },
-        {
-          "time": 220.98,
-          "src": "media/slides/ch10_025.webp",
-          "title": "Ванилька высовывает клюв из рюкзака и прячется…"
-        },
-        {
-          "time": 230.5,
-          "src": "media/slides/ch10_026.webp",
-          "title": "Вика смотрит на Маркуса и решает про…"
-        },
-        {
-          "time": 243.11,
-          "src": "media/slides/ch10_027.webp",
-          "title": "Вика тихо гладит Ванильку"
-        },
-        {
-          "time": 261.95,
-          "src": "media/slides/ch10_028.webp",
-          "title": "Вика стучит в дверь"
-        },
-        {
-          "time": 262.75,
-          "src": "media/slides/ch10_029.webp",
-          "title": "Вика сжимает кулаки и вздёргивает подбородок"
-        },
-        {
-          "time": 290.47,
-          "src": "media/slides/ch10_030.webp",
-          "title": "На пороге полная женщина с очками на…"
-        }
-      ],
-      "questions": [],
-      "circles": []
+     "time": 66.72,
+     "src": "media/slides/ch00_011.webp",
+     "title": "Маленькая фигурка Вики с рюкзаком стоит перед…"
     },
     {
-      "id": "ch11",
-      "number": 11,
-      "title": "Раздел 11. Тётя",
-      "shortTitle": "Тётя",
-      "duration": 364.51,
-      "audio": "media/chapters/ch11.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch11_001.webp",
-          "title": "Вика неуверенно на пороге"
-        },
-        {
-          "time": 5.48,
-          "src": "media/slides/ch11_002.webp",
-          "title": "Тётя ахает и обнимает Вику"
-        },
-        {
-          "time": 13.7,
-          "src": "media/slides/ch11_003.webp",
-          "title": "Тётя бросает быстрый взгляд на темнохода и…"
-        },
-        {
-          "time": 15.73,
-          "src": "media/slides/ch11_004.webp",
-          "title": "Картины с океаном"
-        },
-        {
-          "time": 25.93,
-          "src": "media/slides/ch11_005.webp",
-          "title": "Вика торопливо рассказывает"
-        },
-        {
-          "time": 47.79,
-          "src": "media/slides/ch11_006.webp",
-          "title": "Тётя уклончиво отвечает"
-        },
-        {
-          "time": 55.92,
-          "src": "media/slides/ch11_007.webp",
-          "title": "Облокотившись о стену"
-        },
-        {
-          "time": 71.19,
-          "src": "media/slides/ch11_008.webp",
-          "title": "Маркус насмешливо кривит губы и поворачивается к…"
-        },
-        {
-          "time": 76.1,
-          "src": "media/slides/ch11_009.webp",
-          "title": "Вика порывисто останавливает Маркуса у двери"
-        },
-        {
-          "time": 84.66,
-          "src": "media/slides/ch11_010.webp",
-          "title": "Маркус равнодушно пожимает плечами в дверях"
-        },
-        {
-          "time": 87.98,
-          "src": "media/slides/ch11_011.webp",
-          "title": "Вика растерянно смотрит на закрывшуюся дверь"
-        },
-        {
-          "time": 105.56,
-          "src": "media/slides/ch11_012.webp",
-          "title": "Тётя неодобрительно качает головой вслед темноходу"
-        },
-        {
-          "time": 111.92,
-          "src": "media/slides/ch11_013.webp",
-          "title": "Тётя деловито прикидывает"
-        },
-        {
-          "time": 123.57,
-          "src": "media/slides/ch11_014.webp",
-          "title": "Вика не верит своим ушам"
-        },
-        {
-          "time": 125.61,
-          "src": "media/slides/ch11_015.webp",
-          "title": "Тётя деловито понизила голос"
-        },
-        {
-          "time": 136.68,
-          "src": "media/slides/ch11_016.webp",
-          "title": "Вокруг неё всплывают картинки"
-        },
-        {
-          "time": 152.52,
-          "src": "media/slides/ch11_017.webp",
-          "title": "Тётя командирским тоном перечисляет"
-        },
-        {
-          "time": 165.13,
-          "src": "media/slides/ch11_018.webp",
-          "title": "Самый последний луч другого цвета"
-        },
-        {
-          "time": 170.91,
-          "src": "media/slides/ch11_019.webp",
-          "title": "Предмет из другого мира светится на ладони"
-        },
-        {
-          "time": 177.82,
-          "src": "media/slides/ch11_020.webp",
-          "title": "Голубой последний луч на заброшенной остановке"
-        },
-        {
-          "time": 193.63,
-          "src": "media/slides/ch11_021.webp",
-          "title": "Вика растерянно считает дни"
-        },
-        {
-          "time": 203.23,
-          "src": "media/slides/ch11_022.webp",
-          "title": "Тётя сухо говорит"
-        },
-        {
-          "time": 206.79,
-          "src": "media/slides/ch11_023.webp",
-          "title": "Песочные часы в тумане"
-        },
-        {
-          "time": 213.37,
-          "src": "media/slides/ch11_024.webp",
-          "title": "Комнату заливают оранжевые лучи заката"
-        },
-        {
-          "time": 220.63,
-          "src": "media/slides/ch11_025.webp",
-          "title": "Вика у окна на закате"
-        },
-        {
-          "time": 239.9,
-          "src": "media/slides/ch11_026.webp",
-          "title": "Что Вика нашла"
-        },
-        {
-          "time": 254.42,
-          "src": "media/slides/ch11_027.webp",
-          "title": "Вика осторожно спрашивает"
-        },
-        {
-          "time": 258.16,
-          "src": "media/slides/ch11_028.webp",
-          "title": "Тётя твёрдо закрывает тему"
-        },
-        {
-          "time": 267.82,
-          "src": "media/slides/ch11_029.webp",
-          "title": "Тётя надевает очки и разглядывает кулон у…"
-        },
-        {
-          "time": 275.04,
-          "src": "media/slides/ch11_030.webp",
-          "title": "Вокруг неё острая жёлтая дымка"
-        },
-        {
-          "time": 286.72,
-          "src": "media/slides/ch11_031.webp",
-          "title": "Тётя очень серьёзно говорит"
-        },
-        {
-          "time": 293.74,
-          "src": "media/slides/ch11_032.webp",
-          "title": "В углу стонет Лукас"
-        },
-        {
-          "time": 306.27,
-          "src": "media/slides/ch11_033.webp",
-          "title": "Тётя улыбается Ванильке"
-        },
-        {
-          "time": 314.02,
-          "src": "media/slides/ch11_034.webp",
-          "title": "Вика держит Лукаса за руку"
-        },
-        {
-          "time": 331.17,
-          "src": "media/slides/ch11_035.webp",
-          "title": "Вика подводит Лукаса к распахнутому окну"
-        },
-        {
-          "time": 342.75,
-          "src": "media/slides/ch11_036.webp",
-          "title": "Вика шепчет Лукасу у окна"
-        },
-        {
-          "time": 351.97,
-          "src": "media/slides/ch11_037.webp",
-          "title": "Порыв ветра ударяет им в лицо"
-        },
-        {
-          "time": 355.28,
-          "src": "media/slides/ch11_038.webp",
-          "title": "Лукас вздрагивает и хватает Вику за руку"
-        },
-        {
-          "time": 359.16,
-          "src": "media/slides/ch11_039.webp",
-          "title": "Лукас ожил и изумлённо смотрит на море"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c18_ch11_0",
-          "shortsCode": "Круг 18",
-          "time": 220.83,
-          "question": "Первое сентября всё-таки наступило. Что Вика выиграла?",
-          "anchor": "Вот и второе дно. Вика не хотела, чтобы тридцать первое",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 74.7,
+     "src": "media/slides/ch00_012.webp",
+     "title": "Раскрытая книга на столе"
     },
     {
-      "id": "ch12",
-      "number": 12,
-      "title": "Раздел 12. Радиопередатчик и после книги",
-      "shortTitle": "Радиопередатчик и после книги",
-      "duration": 252.06,
-      "audio": "media/chapters/ch12.mp3",
-      "slides": [
-        {
-          "time": 0.0,
-          "src": "media/slides/ch12_001.webp",
-          "title": "Полосатое покрывало"
-        },
-        {
-          "time": 9.37,
-          "src": "media/slides/ch12_002.webp",
-          "title": "Вика лежит без сна"
-        },
-        {
-          "time": 22.58,
-          "src": "media/slides/ch12_003.webp",
-          "title": "Вика шёпотом разговаривает с Ванилькой"
-        },
-        {
-          "time": 29.21,
-          "src": "media/slides/ch12_004.webp",
-          "title": "Лукас спит в соседней комнате"
-        },
-        {
-          "time": 42.66,
-          "src": "media/slides/ch12_005.webp",
-          "title": "Мама в Кристаллинске ждёт у окна"
-        },
-        {
-          "time": 47.38,
-          "src": "media/slides/ch12_006.webp",
-          "title": "Вика упрямо смотрит в окно на чужие…"
-        },
-        {
-          "time": 58.12,
-          "src": "media/slides/ch12_007.webp",
-          "title": "Закинув руки за голову"
-        },
-        {
-          "time": 64.44,
-          "src": "media/slides/ch12_008.webp",
-          "title": "Видение будущей встречи"
-        },
-        {
-          "time": 71.28,
-          "src": "media/slides/ch12_009.webp",
-          "title": "Парящие Осколки мира медленно сходятся вместе"
-        },
-        {
-          "time": 79.56,
-          "src": "media/slides/ch12_010.webp",
-          "title": "В кулоне вспыхивают и гаснут серебристые искры"
-        },
-        {
-          "time": 94.22,
-          "src": "media/slides/ch12_011.webp",
-          "title": "Тётя бесшумно приоткрывает дверь спальни"
-        },
-        {
-          "time": 97.73,
-          "src": "media/slides/ch12_012.webp",
-          "title": "Тётя идёт через кухонный чулан между мешками…"
-        },
-        {
-          "time": 108.84,
-          "src": "media/slides/ch12_013.webp",
-          "title": "Маленькая комнатка в башне маяка"
-        },
-        {
-          "time": 126.4,
-          "src": "media/slides/ch12_014.webp",
-          "title": "Тётя говорит в микрофон"
-        },
-        {
-          "time": 131.08,
-          "src": "media/slides/ch12_015.webp",
-          "title": "Восемь маяков на скале"
-        },
-        {
-          "time": 135.14,
-          "src": "media/slides/ch12_016.webp",
-          "title": "Тётя у радиопередатчика в тени"
-        },
-        {
-          "time": 147.51,
-          "src": "media/slides/ch12_017.webp",
-          "title": "Маркус уходит в ночи по улице Куидама"
-        },
-        {
-          "time": 159.88,
-          "src": "media/slides/ch12_018.webp",
-          "title": "Вика между двумя взрослыми"
-        },
-        {
-          "time": 175.46,
-          "src": "media/slides/ch12_019.webp",
-          "title": "Вика стоит у края моря тридцать первого…"
-        },
-        {
-          "time": 185.17,
-          "src": "media/slides/ch12_020.webp",
-          "title": "Отводящий взгляд"
-        },
-        {
-          "time": 196.26,
-          "src": "media/slides/ch12_021.webp",
-          "title": "Жители Ово выносят вёдра с серой дымкой"
-        },
-        {
-          "time": 205.51,
-          "src": "media/slides/ch12_022.webp",
-          "title": "Лукас в свете экрана глотает серые тучки…"
-        },
-        {
-          "time": 216.23,
-          "src": "media/slides/ch12_023.webp",
-          "title": "Горсть морских стёкол на ладони взрослого и…"
-        },
-        {
-          "time": 229.37,
-          "src": "media/slides/ch12_024.webp",
-          "title": "Вика гладит серую дымку тревоги и спрашивает"
-        },
-        {
-          "time": 237.26,
-          "src": "media/slides/ch12_025.webp",
-          "title": "Мама наклоняется к маленькой Вике и с…"
-        },
-        {
-          "time": 245.5,
-          "src": "media/slides/ch12_026.webp",
-          "title": "Вика с Ванилькой на плече смотрит с…"
-        }
-      ],
-      "questions": [
-        {
-          "id": "q_c17_ch12_0",
-          "shortsCode": "Круг 17",
-          "time": 135.34,
-          "question": "Кому верить: тёте, которая командует, или наёмнику, который довёл?",
-          "anchor": "Кому говорит тётя? Книга не называет. Она обняла Вику, назвала",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c19_ch12_0",
-          "shortsCode": "Круг 19",
-          "time": 175.66,
-          "question": "Где в нашей жизни тридцать первое августа — и не Колька ли мы сами?",
-          "anchor": "А теперь о нас. У каждого бывает своё тридцать первое",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        },
-        {
-          "id": "q_c20_ch12_0",
-          "shortsCode": "Круг 20",
-          "time": 216.43,
-          "question": "Практика",
-          "anchor": "И напоследок — несколько маленьких заданий, они в ролике круга",
-          "shortSrc": null,
-          "youtubeId": null,
-          "youtubeUrl": null,
-          "durationSec": 12
-        }
-      ],
-      "circles": []
+     "time": 80.72,
+     "src": "media/slides/ch00_013.webp",
+     "title": "Полная разноцветных морских стёкол"
+    },
+    {
+     "time": 94.84,
+     "src": "media/slides/ch00_014.webp",
+     "title": "Листки которого срывает ветер и уносит к…"
     }
-  ]
+   ],
+   "questions": [],
+   "circles": []
+  },
+  {
+   "id": "ch01",
+   "number": 1,
+   "title": "Раздел 1. Секретик",
+   "shortTitle": "Секретик",
+   "duration": 288.76,
+   "audio": "media/chapters/ch01.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch01_001.webp",
+     "title": "Вика сидит на корточках за старой остановкой…"
+    },
+    {
+     "time": 7.24,
+     "src": "media/slides/ch01_002.webp",
+     "title": "Вика оглядывается через плечо"
+    },
+    {
+     "time": 26.08,
+     "src": "media/slides/ch01_003.webp",
+     "title": "Разноцветные обкатанные морем стёкла"
+    },
+    {
+     "time": 31.16,
+     "src": "media/slides/ch01_004.webp",
+     "title": "Вика на морском пляже собирает стёкла в…"
+    },
+    {
+     "time": 40.18,
+     "src": "media/slides/ch01_005.webp",
+     "title": "Морские стёкла рядом с янтарём и жемчужиной…"
+    },
+    {
+     "time": 46.39,
+     "src": "media/slides/ch01_006.webp",
+     "title": "Волна накатывает на острый осколок стекла на…"
+    },
+    {
+     "time": 58.88,
+     "src": "media/slides/ch01_007.webp",
+     "title": "Одичавшие яблоневые сады и заброшенная дорога"
+    },
+    {
+     "time": 68.86,
+     "src": "media/slides/ch01_008.webp",
+     "title": "Вика читает на скамейке остановки"
+    },
+    {
+     "time": 74.64,
+     "src": "media/slides/ch01_009.webp",
+     "title": "К заброшенной остановке подъезжает сказочный автобус"
+    },
+    {
+     "time": 84.63,
+     "src": "media/slides/ch01_010.webp",
+     "title": "Вика выкапывает ямку за остановкой"
+    },
+    {
+     "time": 93.56,
+     "src": "media/slides/ch01_011.webp",
+     "title": "Стёкла"
+    },
+    {
+     "time": 101.4,
+     "src": "media/slides/ch01_012.webp",
+     "title": "Сверху падает тень от детской руки"
+    },
+    {
+     "time": 109.73,
+     "src": "media/slides/ch01_013.webp",
+     "title": "Горсть морских стёкол сверкает как драгоценность"
+    },
+    {
+     "time": 121.09,
+     "src": "media/slides/ch01_014.webp",
+     "title": "Утро тридцать первого августа"
+    },
+    {
+     "time": 134.79,
+     "src": "media/slides/ch01_015.webp",
+     "title": "Открытая мамина шкатулка с украшениями на комоде"
+    },
+    {
+     "time": 139.62,
+     "src": "media/slides/ch01_016.webp",
+     "title": "Кулон в медной оправе меняет цвет с…"
+    },
+    {
+     "time": 148.74,
+     "src": "media/slides/ch01_017.webp",
+     "title": "Старинное кольцо в форме морского конька на…"
+    },
+    {
+     "time": 155.19,
+     "src": "media/slides/ch01_018.webp",
+     "title": "Вика достаёт из бархатного мешочка прозрачно-голубой стеклянный…"
+    },
+    {
+     "time": 167.87,
+     "src": "media/slides/ch01_019.webp",
+     "title": "Держа полумесяц на ладони у окна"
+    },
+    {
+     "time": 171.91,
+     "src": "media/slides/ch01_020.webp",
+     "title": "Мама на пляже показывает маленькой Вике на…"
+    },
+    {
+     "time": 187.63,
+     "src": "media/slides/ch01_021.webp",
+     "title": "Вика прячет полумесяц в карман джинсов"
+    },
+    {
+     "time": 196.05,
+     "src": "media/slides/ch01_022.webp",
+     "title": "Рядом друг с другом"
+    },
+    {
+     "time": 203.74,
+     "src": "media/slides/ch01_023.webp",
+     "title": "Мама закрывает шкатулку на ключ и ставит…"
+    },
+    {
+     "time": 218.57,
+     "src": "media/slides/ch01_024.webp",
+     "title": "Витрина книжного магазина с тетрадями"
+    },
+    {
+     "time": 221.95,
+     "src": "media/slides/ch01_025.webp",
+     "title": "Вика с грустью смотрит на школьные витрины"
+    },
+    {
+     "time": 234.61,
+     "src": "media/slides/ch01_026.webp",
+     "title": "Вика в одичавшем саду срывает нагретое солнцем…"
+    },
+    {
+     "time": 237.88,
+     "src": "media/slides/ch01_027.webp",
+     "title": "Вика на берегу старого карьера-озера строит башенки…"
+    },
+    {
+     "time": 247.22,
+     "src": "media/slides/ch01_028.webp",
+     "title": "Вика лежит на скамейке остановки"
+    },
+    {
+     "time": 257.95,
+     "src": "media/slides/ch01_029.webp",
+     "title": "Тени удлиняются"
+    },
+    {
+     "time": 262.07,
+     "src": "media/slides/ch01_030.webp",
+     "title": "Вика на остановке"
+    },
+    {
+     "time": 280.33,
+     "src": "media/slides/ch01_031.webp",
+     "title": "Огромный календарь-стена и маленькая девочка перед ним"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c02_ch01_0",
+     "shortsCode": "Круг 2",
+     "time": 101.6,
+     "question": "Зачем двенадцатилетней Вике «секретик», если ей самой стыдно?",
+     "anchor": "Остановимся на минуту. Двенадцатилетней девочке стыдно за свой тайник. Стыдно",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c04_ch01_0",
+     "shortsCode": "Круг 4",
+     "time": 196.25,
+     "question": "Почему Вика хочет быть как мама — и что мама прячет?",
+     "anchor": "У мамы — шкатулка с необычным, у дочки — тайник",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c01_ch01_0",
+     "shortsCode": "Круг 1",
+     "time": 262.27,
+     "question": "Почему сказка о другом мире начинается с последнего дня каникул?",
+     "anchor": "Странное начало для сказки о другом мире. Ни урагана, ни",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch02",
+   "number": 2,
+   "title": "Раздел 2. Колька и тридцать второе августа",
+   "shortTitle": "Колька и тридцать второе августа",
+   "duration": 482.95,
+   "audio": "media/chapters/ch02.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch02_001.webp",
+     "title": "Вика у тайника расчищает землю над крышкой…"
+    },
+    {
+     "time": 6.29,
+     "src": "media/slides/ch02_002.webp",
+     "title": "Вика держит голубой полумесяц над стёклами"
+    },
+    {
+     "time": 12.79,
+     "src": "media/slides/ch02_003.webp",
+     "title": "Белый бультерьер с чёрными пятнами и злой…"
+    },
+    {
+     "time": 18.08,
+     "src": "media/slides/ch02_004.webp",
+     "title": "Рыжий толстый мальчишка Колька с бультерьером Рафом…"
+    },
+    {
+     "time": 30.73,
+     "src": "media/slides/ch02_005.webp",
+     "title": "Раф лает и наскакивает на прохожих малышей"
+    },
+    {
+     "time": 42.42,
+     "src": "media/slides/ch02_006.webp",
+     "title": "Вика наскоро засыпает тайник"
+    },
+    {
+     "time": 52.52,
+     "src": "media/slides/ch02_007.webp",
+     "title": "Вика замахивается рюкзаком на пса"
+    },
+    {
+     "time": 54.0,
+     "src": "media/slides/ch02_008.webp",
+     "title": "Колька толкает Вику"
+    },
+    {
+     "time": 64.46,
+     "src": "media/slides/ch02_009.webp",
+     "title": "Колька сидит на корточках над раскопанным секретиком…"
+    },
+    {
+     "time": 70.37,
+     "src": "media/slides/ch02_010.webp",
+     "title": "Колька отбрасывает крышку и сгребает стёкла вместе…"
+    },
+    {
+     "time": 76.74,
+     "src": "media/slides/ch02_011.webp",
+     "title": "Вика на земле"
+    },
+    {
+     "time": 88.78,
+     "src": "media/slides/ch02_012.webp",
+     "title": "Вика молча бросается на Кольку"
+    },
+    {
+     "time": 96.7,
+     "src": "media/slides/ch02_013.webp",
+     "title": "Колька упал и отползает к кустам"
+    },
+    {
+     "time": 104.62,
+     "src": "media/slides/ch02_014.webp",
+     "title": "Колька носком кроссовки отбрасывает стёклышко в кусты"
+    },
+    {
+     "time": 111.7,
+     "src": "media/slides/ch02_015.webp",
+     "title": "Крышка отброшена"
+    },
+    {
+     "time": 120.74,
+     "src": "media/slides/ch02_016.webp",
+     "title": "Колька идёт прочь"
+    },
+    {
+     "time": 134.38,
+     "src": "media/slides/ch02_017.webp",
+     "title": "Вика на коленях ищет на ощупь в…"
+    },
+    {
+     "time": 141.48,
+     "src": "media/slides/ch02_018.webp",
+     "title": "Под яблоневым корнем блестит голубой полумесяц"
+    },
+    {
+     "time": 151.24,
+     "src": "media/slides/ch02_019.webp",
+     "title": "Вика смотрит на горизонт"
+    },
+    {
+     "time": 156.74,
+     "src": "media/slides/ch02_020.webp",
+     "title": "Старое выцветшее объявление на фонарном столбе у…"
+    },
+    {
+     "time": 161.6,
+     "src": "media/slides/ch02_021.webp",
+     "title": "То же объявление в сумерках загорается яркими…"
+    },
+    {
+     "time": 178.44,
+     "src": "media/slides/ch02_022.webp",
+     "title": "Вика торопится по дороге"
+    },
+    {
+     "time": 185.31,
+     "src": "media/slides/ch02_023.webp",
+     "title": "Фонарные столбы вдоль дороги стали ниже"
+    },
+    {
+     "time": 196.76,
+     "src": "media/slides/ch02_024.webp",
+     "title": "Вика смотрит на экран телефона без связи"
+    },
+    {
+     "time": 204.89,
+     "src": "media/slides/ch02_025.webp",
+     "title": "Навстречу из темноты выскакивает пушистый зверёк размером…"
+    },
+    {
+     "time": 214.19,
+     "src": "media/slides/ch02_026.webp",
+     "title": "Вика присела и протягивает руку"
+    },
+    {
+     "time": 219.88,
+     "src": "media/slides/ch02_027.webp",
+     "title": "Зверёк бежит вперёд по лесной дороге"
+    },
+    {
+     "time": 230.21,
+     "src": "media/slides/ch02_028.webp",
+     "title": "Одинокий двухэтажный дом с треугольной крышей и…"
+    },
+    {
+     "time": 234.74,
+     "src": "media/slides/ch02_029.webp",
+     "title": "На пороге высокий худой мужчина в длинном…"
+    },
+    {
+     "time": 244.15,
+     "src": "media/slides/ch02_030.webp",
+     "title": "Вика растерянно объясняет"
+    },
+    {
+     "time": 255.0,
+     "src": "media/slides/ch02_031.webp",
+     "title": "Нилс взволнованно наклоняется"
+    },
+    {
+     "time": 262.56,
+     "src": "media/slides/ch02_032.webp",
+     "title": "Нилс в восторге всплёскивает руками и распахивает…"
+    },
+    {
+     "time": 273.07,
+     "src": "media/slides/ch02_033.webp",
+     "title": "Пучки трав на балках"
+    },
+    {
+     "time": 286.39,
+     "src": "media/slides/ch02_034.webp",
+     "title": "Зверёк свернулся на коленях у Вики за…"
+    },
+    {
+     "time": 293.85,
+     "src": "media/slides/ch02_035.webp",
+     "title": "Нилс заваривает чай с ритуальной тщательностью"
+    },
+    {
+     "time": 298.73,
+     "src": "media/slides/ch02_036.webp",
+     "title": "Вика шёпотом спрашивает"
+    },
+    {
+     "time": 301.44,
+     "src": "media/slides/ch02_037.webp",
+     "title": "Нилс садится напротив"
+    },
+    {
+     "time": 312.46,
+     "src": "media/slides/ch02_038.webp",
+     "title": "Вика отпивает чай"
+    },
+    {
+     "time": 328.84,
+     "src": "media/slides/ch02_039.webp",
+     "title": "Целый мир раскалывается на парящие куски-Осколки"
+    },
+    {
+     "time": 339.8,
+     "src": "media/slides/ch02_040.webp",
+     "title": "Между парящими Осколками земли клубится плотная пелена…"
+    },
+    {
+     "time": 347.47,
+     "src": "media/slides/ch02_041.webp",
+     "title": "На двух разных Осколках люди тянут руки…"
+    },
+    {
+     "time": 360.92,
+     "src": "media/slides/ch02_042.webp",
+     "title": "Вика мечтает на остановке о волшебном автобусе"
+    },
+    {
+     "time": 369.81,
+     "src": "media/slides/ch02_043.webp",
+     "title": "Вика за столом на чужой кухне"
+    },
+    {
+     "time": 386.62,
+     "src": "media/slides/ch02_044.webp",
+     "title": "Нилс утешает Вику"
+    },
+    {
+     "time": 392.99,
+     "src": "media/slides/ch02_045.webp",
+     "title": "Приоткрытая"
+    },
+    {
+     "time": 403.48,
+     "src": "media/slides/ch02_046.webp",
+     "title": "Вика с надеждой спрашивает"
+    },
+    {
+     "time": 421.86,
+     "src": "media/slides/ch02_047.webp",
+     "title": "Восемь листков календаря веером"
+    },
+    {
+     "time": 427.59,
+     "src": "media/slides/ch02_048.webp",
+     "title": "Вика одиноко сидит"
+    },
+    {
+     "time": 441.18,
+     "src": "media/slides/ch02_049.webp",
+     "title": "Нилс сыплет в чайник щепотку сушёного спокойствия…"
+    },
+    {
+     "time": 450.23,
+     "src": "media/slides/ch02_050.webp",
+     "title": "Вика уснула за столом"
+    },
+    {
+     "time": 452.89,
+     "src": "media/slides/ch02_051.webp",
+     "title": "Полная луна над заброшенной остановкой"
+    },
+    {
+     "time": 466.5,
+     "src": "media/slides/ch02_052.webp",
+     "title": "Одна тропа к светящемуся сказочному лесу"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c03_ch02_0",
+     "shortsCode": "Круг 3",
+     "time": 111.9,
+     "question": "Что мир Вики делает с иным — и кто такой Колька?",
+     "anchor": "Кольку раздражает не драка. Его раздражает сокровище. Что именно он",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c06_ch02_0",
+     "shortsCode": "Круг 6",
+     "time": 453.09,
+     "question": "Время остановилось — это подарок или побег?",
+     "anchor": "Посмотрите, что случилось. Вике не хотелось, чтобы тридцать первое августа",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch03",
+   "number": 3,
+   "title": "Раздел 3. Приют бездомных мечт",
+   "shortTitle": "Приют бездомных мечт",
+   "duration": 470.93,
+   "audio": "media/chapters/ch03.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch03_001.webp",
+     "title": "Вика просыпается в маленькой спальне под самой…"
+    },
+    {
+     "time": 10.52,
+     "src": "media/slides/ch03_002.webp",
+     "title": "Вика выглядывает в окно у самого пола"
+    },
+    {
+     "time": 20.17,
+     "src": "media/slides/ch03_003.webp",
+     "title": "Вика сидя на кровати нащупывает в кармане…"
+    },
+    {
+     "time": 28.04,
+     "src": "media/slides/ch03_004.webp",
+     "title": "Светящаяся мечта ведёт Вику по деревянному коридору…"
+    },
+    {
+     "time": 31.91,
+     "src": "media/slides/ch03_005.webp",
+     "title": "Большая комната приюта"
+    },
+    {
+     "time": 44.64,
+     "src": "media/slides/ch03_006.webp",
+     "title": "Нилс в белой рубашке с кружевными манжетами…"
+    },
+    {
+     "time": 53.58,
+     "src": "media/slides/ch03_007.webp",
+     "title": "Нилс с гордостью обводит рукой приют"
+    },
+    {
+     "time": 62.52,
+     "src": "media/slides/ch03_008.webp",
+     "title": "Горожане издали показывают пальцем на одинокий дом…"
+    },
+    {
+     "time": 70.76,
+     "src": "media/slides/ch03_009.webp",
+     "title": "Нилс с интересом спрашивает Вику"
+    },
+    {
+     "time": 77.2,
+     "src": "media/slides/ch03_010.webp",
+     "title": "Маленькая шестилетняя Вика в балетном классе у…"
+    },
+    {
+     "time": 86.3,
+     "src": "media/slides/ch03_011.webp",
+     "title": "Высокая сухая прима-балерина с тугим пучком и…"
+    },
+    {
+     "time": 100.32,
+     "src": "media/slides/ch03_012.webp",
+     "title": "Маленькая Вика выходит из класса и твёрдо…"
+    },
+    {
+     "time": 103.14,
+     "src": "media/slides/ch03_013.webp",
+     "title": "Мама молча и внимательно смотрит на маленькую…"
+    },
+    {
+     "time": 113.71,
+     "src": "media/slides/ch03_014.webp",
+     "title": "Держа на руках пушистую мечту"
+    },
+    {
+     "time": 123.5,
+     "src": "media/slides/ch03_015.webp",
+     "title": "Маленький спортсмен годами тренируется"
+    },
+    {
+     "time": 130.99,
+     "src": "media/slides/ch03_016.webp",
+     "title": "Брошенные мечты бродят одни по пустой дороге"
+    },
+    {
+     "time": 139.63,
+     "src": "media/slides/ch03_017.webp",
+     "title": "Золотистая мечта трётся о ноги Вики"
+    },
+    {
+     "time": 146.53,
+     "src": "media/slides/ch03_018.webp",
+     "title": "Вика берёт тёплую мечту на руки и…"
+    },
+    {
+     "time": 155.95,
+     "src": "media/slides/ch03_019.webp",
+     "title": "Вика держит мечту перед лицом и знакомится"
+    },
+    {
+     "time": 166.37,
+     "src": "media/slides/ch03_020.webp",
+     "title": "Нилс тихо говорит"
+    },
+    {
+     "time": 178.25,
+     "src": "media/slides/ch03_021.webp",
+     "title": "Тосты и баночка варенья из лиловых лепестков…"
+    },
+    {
+     "time": 184.47,
+     "src": "media/slides/ch03_022.webp",
+     "title": "Кругленькая женщина с медовыми кудрями варит варенье"
+    },
+    {
+     "time": 197.27,
+     "src": "media/slides/ch03_023.webp",
+     "title": "Вполголоса"
+    },
+    {
+     "time": 205.15,
+     "src": "media/slides/ch03_024.webp",
+     "title": "По жёлто-зелёной дорожке к дому едет старинный…"
+    },
+    {
+     "time": 215.91,
+     "src": "media/slides/ch03_025.webp",
+     "title": "Лукас спрыгивает с колесипеда и обнимает дядю…"
+    },
+    {
+     "time": 221.51,
+     "src": "media/slides/ch03_026.webp",
+     "title": "Лукас вытаращил глаза и тычет пальцем в…"
+    },
+    {
+     "time": 232.45,
+     "src": "media/slides/ch03_027.webp",
+     "title": "Нилс торжественно и тихо говорит"
+    },
+    {
+     "time": 236.23,
+     "src": "media/slides/ch03_028.webp",
+     "title": "Лукас в восторге засыпает Вику вопросами"
+    },
+    {
+     "time": 242.4,
+     "src": "media/slides/ch03_029.webp",
+     "title": "Вика молча смотрит на восторженного Лукаса"
+    },
+    {
+     "time": 247.67,
+     "src": "media/slides/ch03_030.webp",
+     "title": "Нилс протягивает Вике кусочек проволоки и шнурок"
+    },
+    {
+     "time": 254.14,
+     "src": "media/slides/ch03_031.webp",
+     "title": "Мощёная дорога ведёт в аккуратный лес вдоль…"
+    },
+    {
+     "time": 264.42,
+     "src": "media/slides/ch03_032.webp",
+     "title": "Вика на ходу обматывает голубой полумесяц проволокой"
+    },
+    {
+     "time": 275.5,
+     "src": "media/slides/ch03_033.webp",
+     "title": "Вокруг Лукаса вьётся оранжевая дымка в синюю…"
+    },
+    {
+     "time": 288.76,
+     "src": "media/slides/ch03_034.webp",
+     "title": "Вика среди мечт и цветных дымок чувств"
+    },
+    {
+     "time": 297.82,
+     "src": "media/slides/ch03_035.webp",
+     "title": "Вика прикрывает кулон рукой и оглядывается"
+    },
+    {
+     "time": 306.88,
+     "src": "media/slides/ch03_036.webp",
+     "title": "Кулон на шее Вики"
+    },
+    {
+     "time": 316.89,
+     "src": "media/slides/ch03_037.webp",
+     "title": "Вика среди светящихся мечт прикрывает кулон ладонью…"
+    },
+    {
+     "time": 324.44,
+     "src": "media/slides/ch03_038.webp",
+     "title": "Морщится"
+    },
+    {
+     "time": 331.27,
+     "src": "media/slides/ch03_039.webp",
+     "title": "Вдали сплошная стена живого чёрного тумана до…"
+    },
+    {
+     "time": 348.28,
+     "src": "media/slides/ch03_040.webp",
+     "title": "Лукас шёпотом рассказывает"
+    },
+    {
+     "time": 372.26,
+     "src": "media/slides/ch03_041.webp",
+     "title": "Нилс бросается в стену чёрного тумана искать…"
+    },
+    {
+     "time": 382.26,
+     "src": "media/slides/ch03_042.webp",
+     "title": "Нилс возвращается из тумана сам не свой"
+    },
+    {
+     "time": 394.76,
+     "src": "media/slides/ch03_043.webp",
+     "title": "Пустая детская спальня под крышей с восемью…"
+    },
+    {
+     "time": 404.16,
+     "src": "media/slides/ch03_044.webp",
+     "title": "Мальчишки на колесипедах едут вдоль края Тумарья…"
+    },
+    {
+     "time": 414.97,
+     "src": "media/slides/ch03_045.webp",
+     "title": "Таинственный силуэт темнохода выходит из чёрного тумана…"
+    },
+    {
+     "time": 423.61,
+     "src": "media/slides/ch03_046.webp",
+     "title": "Тёмная фигура темнохода"
+    },
+    {
+     "time": 435.04,
+     "src": "media/slides/ch03_047.webp",
+     "title": "Вика задумчиво смотрит на Лукаса по дороге…"
+    },
+    {
+     "time": 446.98,
+     "src": "media/slides/ch03_048.webp",
+     "title": "Лукас мечтательно смотрит на туман"
+    },
+    {
+     "time": 456.8,
+     "src": "media/slides/ch03_049.webp",
+     "title": "Вика серьёзно спрашивает"
+    },
+    {
+     "time": 464.3,
+     "src": "media/slides/ch03_050.webp",
+     "title": "Лукас идёт молча"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c07_ch03_0",
+     "shortsCode": "Круг 7",
+     "time": 288.96,
+     "question": "Что происходит с даром, когда он становится нормой?",
+     "anchor": "Заметили? Дома Вика прятала свои стёкла, а здесь видит мечты,",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch04",
+   "number": 4,
+   "title": "Раздел 4. Пекарня смеха",
+   "shortTitle": "Пекарня смеха",
+   "duration": 364.64,
+   "audio": "media/chapters/ch04.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch04_001.webp",
+     "title": "Нилс ждёт на крыльце в сюртуке и…"
+    },
+    {
+     "time": 14.88,
+     "src": "media/slides/ch04_002.webp",
+     "title": "Нилс делано бодро утешает Вику"
+    },
+    {
+     "time": 26.88,
+     "src": "media/slides/ch04_003.webp",
+     "title": "Вика честно вздыхает"
+    },
+    {
+     "time": 33.55,
+     "src": "media/slides/ch04_004.webp",
+     "title": "Ванилька сидит у неё на плече"
+    },
+    {
+     "time": 48.92,
+     "src": "media/slides/ch04_005.webp",
+     "title": "Город Ово в низине"
+    },
+    {
+     "time": 56.89,
+     "src": "media/slides/ch04_006.webp",
+     "title": "Флажки"
+    },
+    {
+     "time": 68.29,
+     "src": "media/slides/ch04_007.webp",
+     "title": "Нилс вполголоса договаривается с Викой на краю…"
+    },
+    {
+     "time": 76.89,
+     "src": "media/slides/ch04_008.webp",
+     "title": "Восемь столов с жёлтыми скатертями"
+    },
+    {
+     "time": 85.42,
+     "src": "media/slides/ch04_009.webp",
+     "title": "Лукас высыпает в рот горсть пузырей и…"
+    },
+    {
+     "time": 91.11,
+     "src": "media/slides/ch04_010.webp",
+     "title": "Вика осторожно пробует пузырь двумя пальцами и…"
+    },
+    {
+     "time": 100.58,
+     "src": "media/slides/ch04_011.webp",
+     "title": "Вика закрыла глаза от удовольствия"
+    },
+    {
+     "time": 114.69,
+     "src": "media/slides/ch04_012.webp",
+     "title": "Нилс расспрашивает горожан у столов"
+    },
+    {
+     "time": 118.38,
+     "src": "media/slides/ch04_013.webp",
+     "title": "Невысокий толстячок в зелёном бархатном сюртуке и…"
+    },
+    {
+     "time": 131.92,
+     "src": "media/slides/ch04_014.webp",
+     "title": "Толстячок говорит снисходительно"
+    },
+    {
+     "time": 151.32,
+     "src": "media/slides/ch04_015.webp",
+     "title": "Толстячок хлопает Нилса по плечу"
+    },
+    {
+     "time": 159.02,
+     "src": "media/slides/ch04_016.webp",
+     "title": "Нилс в стороне снимает пенсне и долго…"
+    },
+    {
+     "time": 171.06,
+     "src": "media/slides/ch04_017.webp",
+     "title": "Лукас плутовато подкрадывается сзади к толстячку"
+    },
+    {
+     "time": 178.8,
+     "src": "media/slides/ch04_018.webp",
+     "title": "Толстячок хватается за сползающие шорты"
+    },
+    {
+     "time": 186.54,
+     "src": "media/slides/ch04_019.webp",
+     "title": "Вика украдкой пожимает Нилсу руку"
+    },
+    {
+     "time": 195.2,
+     "src": "media/slides/ch04_020.webp",
+     "title": "Пекарня смеха с пузырями и банки варенья…"
+    },
+    {
+     "time": 204.03,
+     "src": "media/slides/ch04_021.webp",
+     "title": "Нилс один в толпе"
+    },
+    {
+     "time": 213.79,
+     "src": "media/slides/ch04_022.webp",
+     "title": "Нилс поздно вечером подбирает у дороги брошенную…"
+    },
+    {
+     "time": 229.49,
+     "src": "media/slides/ch04_023.webp",
+     "title": "Фрея Хильда у окна возле моста"
+    },
+    {
+     "time": 235.01,
+     "src": "media/slides/ch04_024.webp",
+     "title": "Хильда вглядывается в Вику"
+    },
+    {
+     "time": 238.95,
+     "src": "media/slides/ch04_025.webp",
+     "title": "Хильда тепло улыбается"
+    },
+    {
+     "time": 252.45,
+     "src": "media/slides/ch04_026.webp",
+     "title": "В квартиру Вики входит полная энергичная тётя…"
+    },
+    {
+     "time": 259.08,
+     "src": "media/slides/ch04_027.webp",
+     "title": "Кадка с пальмой переезжает в другой угол"
+    },
+    {
+     "time": 273.52,
+     "src": "media/slides/ch04_028.webp",
+     "title": "Мама растерянно уступает напору тёти"
+    },
+    {
+     "time": 276.75,
+     "src": "media/slides/ch04_029.webp",
+     "title": "Тётя поучает маленькую Вику"
+    },
+    {
+     "time": 287.06,
+     "src": "media/slides/ch04_030.webp",
+     "title": "Маленькая Вика нарочно сидит в пустом классе…"
+    },
+    {
+     "time": 292.39,
+     "src": "media/slides/ch04_031.webp",
+     "title": "Кухня"
+    },
+    {
+     "time": 297.47,
+     "src": "media/slides/ch04_032.webp",
+     "title": "Вика с надеждой выдыхает"
+    },
+    {
+     "time": 307.77,
+     "src": "media/slides/ch04_033.webp",
+     "title": "Вика опустила голову"
+    },
+    {
+     "time": 322.45,
+     "src": "media/slides/ch04_034.webp",
+     "title": "Острая прима-балерина с указкой"
+    },
+    {
+     "time": 343.86,
+     "src": "media/slides/ch04_035.webp",
+     "title": "Вика маленькая перед большими часами"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c08_ch04_0",
+     "shortsCode": "Круг 8",
+     "time": 195.4,
+     "question": "Почему тот, кто видит больше всех, становится изгоем?",
+     "anchor": "Странно, правда? В этом городе пекут смех и, как говорит",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c05_ch04_0",
+     "shortsCode": "Круг 5",
+     "time": 322.65,
+     "question": "Можно ли сопротивляться тому, что не спрашивает о готовности?",
+     "anchor": "Сложим вместе. Острая прима-балерина: ногу выше! Тётя-стихия, у которой одно",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch05",
+   "number": 5,
+   "title": "Раздел 5. Мусор",
+   "shortTitle": "Мусор",
+   "duration": 430.07,
+   "audio": "media/chapters/ch05.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch05_001.webp",
+     "title": "Краски тускнеют"
+    },
+    {
+     "time": 16.25,
+     "src": "media/slides/ch05_002.webp",
+     "title": "Встревоженная толпа на площади"
+    },
+    {
+     "time": 27.22,
+     "src": "media/slides/ch05_003.webp",
+     "title": "На мосту скрипучая телега с тюками"
+    },
+    {
+     "time": 43.56,
+     "src": "media/slides/ch05_004.webp",
+     "title": "Лукас машет рукой на телегу как на…"
+    },
+    {
+     "time": 51.48,
+     "src": "media/slides/ch05_005.webp",
+     "title": "Лукас поражённо спрашивает"
+    },
+    {
+     "time": 66.24,
+     "src": "media/slides/ch05_006.webp",
+     "title": "Вика неуверенно отвечает"
+    },
+    {
+     "time": 72.43,
+     "src": "media/slides/ch05_007.webp",
+     "title": "Школьный коридор"
+    },
+    {
+     "time": 77.15,
+     "src": "media/slides/ch05_008.webp",
+     "title": "Вика складывает серую дымку обиды в пакет"
+    },
+    {
+     "time": 85.47,
+     "src": "media/slides/ch05_009.webp",
+     "title": "Лукас бойко объясняет"
+    },
+    {
+     "time": 92.46,
+     "src": "media/slides/ch05_010.webp",
+     "title": "Таинственные мусорщики в плащах увозят телеги в…"
+    },
+    {
+     "time": 102.95,
+     "src": "media/slides/ch05_011.webp",
+     "title": "Горожане бросают тюки с чёрным мусором в…"
+    },
+    {
+     "time": 112.45,
+     "src": "media/slides/ch05_012.webp",
+     "title": "Вика с мамой на экскурсии у моря"
+    },
+    {
+     "time": 120.33,
+     "src": "media/slides/ch05_013.webp",
+     "title": "На берег выброшен кит"
+    },
+    {
+     "time": 127.22,
+     "src": "media/slides/ch05_014.webp",
+     "title": "Вика смотрит на далёкий туман и понимает"
+    },
+    {
+     "time": 134.61,
+     "src": "media/slides/ch05_015.webp",
+     "title": "Вика усмехается сама себе"
+    },
+    {
+     "time": 143.07,
+     "src": "media/slides/ch05_016.webp",
+     "title": "Нилс молча идёт по дороге"
+    },
+    {
+     "time": 154.45,
+     "src": "media/slides/ch05_017.webp",
+     "title": "Нилс резко останавливается и строго говорит"
+    },
+    {
+     "time": 172.31,
+     "src": "media/slides/ch05_018.webp",
+     "title": "Вика сердито надувает губы"
+    },
+    {
+     "time": 182.94,
+     "src": "media/slides/ch05_019.webp",
+     "title": "Вика осторожно спрашивает"
+    },
+    {
+     "time": 186.24,
+     "src": "media/slides/ch05_020.webp",
+     "title": "Нилс глухо отвечает"
+    },
+    {
+     "time": 191.8,
+     "src": "media/slides/ch05_021.webp",
+     "title": "У самого дома Нилс останавливается"
+    },
+    {
+     "time": 203.88,
+     "src": "media/slides/ch05_022.webp",
+     "title": "Полное серой дымки обид"
+    },
+    {
+     "time": 212.76,
+     "src": "media/slides/ch05_023.webp",
+     "title": "Чёрный туман медленно наползает на край сказочного…"
+    },
+    {
+     "time": 222.58,
+     "src": "media/slides/ch05_024.webp",
+     "title": "Вика прижимает руку к сердцу"
+    },
+    {
+     "time": 231.93,
+     "src": "media/slides/ch05_025.webp",
+     "title": "Тёмный огонёк в ладонях превращается в яркое…"
+    },
+    {
+     "time": 240.32,
+     "src": "media/slides/ch05_026.webp",
+     "title": "Вика заглядывает в комнату мальчика"
+    },
+    {
+     "time": 246.39,
+     "src": "media/slides/ch05_027.webp",
+     "title": "Библиотека от пола до потолка"
+    },
+    {
+     "time": 255.49,
+     "src": "media/slides/ch05_028.webp",
+     "title": "Нилс стоит в дверях библиотеки"
+    },
+    {
+     "time": 260.74,
+     "src": "media/slides/ch05_029.webp",
+     "title": "Нилс с болью говорит"
+    },
+    {
+     "time": 278.45,
+     "src": "media/slides/ch05_030.webp",
+     "title": "Женщина"
+    },
+    {
+     "time": 284.9,
+     "src": "media/slides/ch05_031.webp",
+     "title": "Она в Ово"
+    },
+    {
+     "time": 292.83,
+     "src": "media/slides/ch05_032.webp",
+     "title": "Вика решительно сжимает кулаки"
+    },
+    {
+     "time": 304.06,
+     "src": "media/slides/ch05_033.webp",
+     "title": "Куриный пирог в глиняной форме"
+    },
+    {
+     "time": 313.93,
+     "src": "media/slides/ch05_034.webp",
+     "title": "Вика с любопытством спрашивает Нилса через стол"
+    },
+    {
+     "time": 320.07,
+     "src": "media/slides/ch05_035.webp",
+     "title": "У него в руках чашка чая"
+    },
+    {
+     "time": 328.33,
+     "src": "media/slides/ch05_036.webp",
+     "title": "Нилс сидит среди мечт"
+    },
+    {
+     "time": 332.77,
+     "src": "media/slides/ch05_037.webp",
+     "title": "Нилс снимает пенсне и смущённо протирает его"
+    },
+    {
+     "time": 340.67,
+     "src": "media/slides/ch05_038.webp",
+     "title": "Вика горячо вскакивает со стула"
+    },
+    {
+     "time": 350.65,
+     "src": "media/slides/ch05_039.webp",
+     "title": "Нилс грустно усмехается"
+    },
+    {
+     "time": 351.87,
+     "src": "media/slides/ch05_040.webp",
+     "title": "Маленькая фигура снова и снова стучит в…"
+    },
+    {
+     "time": 366.29,
+     "src": "media/slides/ch05_041.webp",
+     "title": "Вика уверенно говорит"
+    },
+    {
+     "time": 375.43,
+     "src": "media/slides/ch05_042.webp",
+     "title": "Вика смотрит на него упрямо"
+    },
+    {
+     "time": 381.32,
+     "src": "media/slides/ch05_043.webp",
+     "title": "Вика смотрит в окно на ночные холмы…"
+    },
+    {
+     "time": 387.22,
+     "src": "media/slides/ch05_044.webp",
+     "title": "Мечта о будущем"
+    },
+    {
+     "time": 397.11,
+     "src": "media/slides/ch05_045.webp",
+     "title": "Нилс с плотно сжатыми челюстями"
+    },
+    {
+     "time": 412.35,
+     "src": "media/slides/ch05_046.webp",
+     "title": "На одной чаше закрытое ведро с серой…"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c09_ch05_0",
+     "shortsCode": "Круг 9",
+     "time": 204.08,
+     "question": "Можно ли выбросить плохое — и куда оно денется?",
+     "anchor": "Давайте остановимся здесь. В Ово обиду можно сложить в ведро",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c10_ch05_0",
+     "shortsCode": "Круг 10",
+     "time": 397.31,
+     "question": "Прав ли критик: «безотходное производство» Нилса учит подавлять чувства?",
+     "anchor": "Есть читатели, которым этот ответ Нилса не нравится. «Безотходное производство»",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch06",
+   "number": 6,
+   "title": "Раздел 6. Конфитюрная фреи Греты",
+   "shortTitle": "Конфитюрная фреи Греты",
+   "duration": 532.72,
+   "audio": "media/chapters/ch06.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch06_001.webp",
+     "title": "Сиреневая дымка над холмами"
+    },
+    {
+     "time": 3.3,
+     "src": "media/slides/ch06_002.webp",
+     "title": "Нилс посыпает мисочки мечт засушенным вниманием из…"
+    },
+    {
+     "time": 15.6,
+     "src": "media/slides/ch06_003.webp",
+     "title": "Лукас заговорщицки шепчет на кухне"
+    },
+    {
+     "time": 22.57,
+     "src": "media/slides/ch06_004.webp",
+     "title": "Лукас смущённо разглядывает носки ботинок"
+    },
+    {
+     "time": 37.18,
+     "src": "media/slides/ch06_005.webp",
+     "title": "Оладьи на тарелках"
+    },
+    {
+     "time": 40.35,
+     "src": "media/slides/ch06_006.webp",
+     "title": "На ветвях сада висят стеклянные колбочки"
+    },
+    {
+     "time": 51.41,
+     "src": "media/slides/ch06_007.webp",
+     "title": "Нилс поверх пенсне смотрит на ребят и…"
+    },
+    {
+     "time": 61.9,
+     "src": "media/slides/ch06_008.webp",
+     "title": "Вика у стены тумана"
+    },
+    {
+     "time": 75.01,
+     "src": "media/slides/ch06_009.webp",
+     "title": "Но взгляд упрямый"
+    },
+    {
+     "time": 80.58,
+     "src": "media/slides/ch06_010.webp",
+     "title": "Вика думает о маме"
+    },
+    {
+     "time": 90.97,
+     "src": "media/slides/ch06_011.webp",
+     "title": "Вика смеётся над колесипедом"
+    },
+    {
+     "time": 102.32,
+     "src": "media/slides/ch06_012.webp",
+     "title": "Вика примирительно объясняет"
+    },
+    {
+     "time": 118.01,
+     "src": "media/slides/ch06_013.webp",
+     "title": "Ово на второй взгляд"
+    },
+    {
+     "time": 132.59,
+     "src": "media/slides/ch06_014.webp",
+     "title": "Витрина с баночками"
+    },
+    {
+     "time": 140.42,
+     "src": "media/slides/ch06_015.webp",
+     "title": "Полки с разноцветными баночками"
+    },
+    {
+     "time": 158.28,
+     "src": "media/slides/ch06_016.webp",
+     "title": "Грета радушно встречает ребят"
+    },
+    {
+     "time": 172.18,
+     "src": "media/slides/ch06_017.webp",
+     "title": "Вика пробует варенье"
+    },
+    {
+     "time": 179.65,
+     "src": "media/slides/ch06_018.webp",
+     "title": "Забирая ложечку"
+    },
+    {
+     "time": 183.64,
+     "src": "media/slides/ch06_019.webp",
+     "title": "Грета изумлённо всплёскивает руками"
+    },
+    {
+     "time": 193.14,
+     "src": "media/slides/ch06_020.webp",
+     "title": "Грета достаёт серебряные щипчики и фарфоровую мисочку"
+    },
+    {
+     "time": 205.82,
+     "src": "media/slides/ch06_021.webp",
+     "title": "Грета щёлкает щипчиками у головы Вики"
+    },
+    {
+     "time": 211.62,
+     "src": "media/slides/ch06_022.webp",
+     "title": "Старинный осенний парк горит красным и золотым"
+    },
+    {
+     "time": 226.78,
+     "src": "media/slides/ch06_023.webp",
+     "title": "Вика удивлённо смотрит на картинку осеннего парка…"
+    },
+    {
+     "time": 244.96,
+     "src": "media/slides/ch06_024.webp",
+     "title": "Тот же осенний парк"
+    },
+    {
+     "time": 259.06,
+     "src": "media/slides/ch06_025.webp",
+     "title": "Вика смотрит на осенний листок в ладони"
+    },
+    {
+     "time": 267.48,
+     "src": "media/slides/ch06_026.webp",
+     "title": "Грета варит новое варенье"
+    },
+    {
+     "time": 284.18,
+     "src": "media/slides/ch06_027.webp",
+     "title": "Грета роняет серебряные щипчики"
+    },
+    {
+     "time": 292.05,
+     "src": "media/slides/ch06_028.webp",
+     "title": "В дверях юноша-темноход"
+    },
+    {
+     "time": 306.8,
+     "src": "media/slides/ch06_029.webp",
+     "title": "Маркус ровно говорит"
+    },
+    {
+     "time": 319.16,
+     "src": "media/slides/ch06_030.webp",
+     "title": "Девушка с зелёными глазами и веснушками машет…"
+    },
+    {
+     "time": 332.62,
+     "src": "media/slides/ch06_031.webp",
+     "title": "Грета плачет в передник в горошек"
+    },
+    {
+     "time": 342.99,
+     "src": "media/slides/ch06_032.webp",
+     "title": "В лавку входит мэр"
+    },
+    {
+     "time": 355.6,
+     "src": "media/slides/ch06_033.webp",
+     "title": "Мэр важно поднимает палец"
+    },
+    {
+     "time": 369.59,
+     "src": "media/slides/ch06_034.webp",
+     "title": "Грета тихо шепчет"
+    },
+    {
+     "time": 383.04,
+     "src": "media/slides/ch06_035.webp",
+     "title": "Мэр тяжело смотрит на темнохода"
+    },
+    {
+     "time": 393.9,
+     "src": "media/slides/ch06_036.webp",
+     "title": "Маркус спокойно отвечает"
+    },
+    {
+     "time": 400.68,
+     "src": "media/slides/ch06_037.webp",
+     "title": "Мэр грозит пальцем"
+    },
+    {
+     "time": 406.84,
+     "src": "media/slides/ch06_038.webp",
+     "title": "Маркус усмехается с вызовом"
+    },
+    {
+     "time": 415.85,
+     "src": "media/slides/ch06_039.webp",
+     "title": "Мэр побагровел и раздулся над тугим воротничком"
+    },
+    {
+     "time": 420.08,
+     "src": "media/slides/ch06_040.webp",
+     "title": "Маркус пожимает плечами и выходит на улицу"
+    },
+    {
+     "time": 427.59,
+     "src": "media/slides/ch06_041.webp",
+     "title": "Мэр как ни в чём не бывало…"
+    },
+    {
+     "time": 442.47,
+     "src": "media/slides/ch06_042.webp",
+     "title": "Вика заученно отвечает мэру"
+    },
+    {
+     "time": 448.79,
+     "src": "media/slides/ch06_043.webp",
+     "title": "Грета бормочет ему вслед"
+    },
+    {
+     "time": 458.07,
+     "src": "media/slides/ch06_044.webp",
+     "title": "Грета просит ребят догнать темнохода"
+    },
+    {
+     "time": 462.54,
+     "src": "media/slides/ch06_045.webp",
+     "title": "Темноход и Нилс"
+    },
+    {
+     "time": 473.17,
+     "src": "media/slides/ch06_046.webp",
+     "title": "Стена тумана шевелится"
+    },
+    {
+     "time": 481.77,
+     "src": "media/slides/ch06_047.webp",
+     "title": "Дома её подравнивают по линейке"
+    },
+    {
+     "time": 496.2,
+     "src": "media/slides/ch06_048.webp",
+     "title": "Тихая улочка с петуниями на балкончиках"
+    },
+    {
+     "time": 505.8,
+     "src": "media/slides/ch06_049.webp",
+     "title": "Чёрная кошка перебегает мостовую перед Викой"
+    },
+    {
+     "time": 510.6,
+     "src": "media/slides/ch06_050.webp",
+     "title": "Сквер с восемью клумбами и фонтаном"
+    },
+    {
+     "time": 522.36,
+     "src": "media/slides/ch06_051.webp",
+     "title": "Маркус резко поворачивается к Вике"
+    },
+    {
+     "time": 528.32,
+     "src": "media/slides/ch06_052.webp",
+     "title": "Вика вежливо подходит"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c11_ch06_0",
+     "shortsCode": "Круг 11",
+     "time": 259.26,
+     "question": "Почему Грета взяла самое обычное воспоминание?",
+     "anchor": "Вика умеет различать. Она видит мечты и чувствует запахи чувств.",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c12_ch06_0",
+     "shortsCode": "Круг 12",
+     "time": 462.74,
+     "question": "Почему Восьмирье начинает меняться, когда в нём появляется Вика?",
+     "anchor": "Вспомните круг восемь: над тем, кто видит больше, смеются, а",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch07",
+   "number": 7,
+   "title": "Раздел 7. Цена",
+   "shortTitle": "Цена",
+   "duration": 435.66,
+   "audio": "media/chapters/ch07.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch07_001.webp",
+     "title": "Маркус пересаживается на скамейку в сквере с…"
+    },
+    {
+     "time": 15.24,
+     "src": "media/slides/ch07_002.webp",
+     "title": "Маркус ровно объясняет"
+    },
+    {
+     "time": 33.02,
+     "src": "media/slides/ch07_003.webp",
+     "title": "Вика умоляюще просит"
+    },
+    {
+     "time": 42.02,
+     "src": "media/slides/ch07_004.webp",
+     "title": "Вика упрямо спорит"
+    },
+    {
+     "time": 53.11,
+     "src": "media/slides/ch07_005.webp",
+     "title": "Луч солнца из-за крыш касается кулона на…"
+    },
+    {
+     "time": 60.08,
+     "src": "media/slides/ch07_006.webp",
+     "title": "Маркус пристально смотрит на кулон"
+    },
+    {
+     "time": 73.02,
+     "src": "media/slides/ch07_007.webp",
+     "title": "В сквер вбегает запыхавшийся Лукас"
+    },
+    {
+     "time": 76.83,
+     "src": "media/slides/ch07_008.webp",
+     "title": "Лукас поперхнулся"
+    },
+    {
+     "time": 98.94,
+     "src": "media/slides/ch07_009.webp",
+     "title": "Маркус с хищным любопытством расспрашивает"
+    },
+    {
+     "time": 110.55,
+     "src": "media/slides/ch07_010.webp",
+     "title": "Маркус холодно называет цену"
+    },
+    {
+     "time": 127.71,
+     "src": "media/slides/ch07_011.webp",
+     "title": "Лукас стоит с открытым ртом"
+    },
+    {
+     "time": 136.36,
+     "src": "media/slides/ch07_012.webp",
+     "title": "Из рюкзака высовывает мордочку Ванилька"
+    },
+    {
+     "time": 141.23,
+     "src": "media/slides/ch07_013.webp",
+     "title": "Лицо Маркуса вдруг смягчается"
+    },
+    {
+     "time": 146.27,
+     "src": "media/slides/ch07_014.webp",
+     "title": "Вика держит Ванильку"
+    },
+    {
+     "time": 153.45,
+     "src": "media/slides/ch07_015.webp",
+     "title": "Маркус тихо переспрашивает"
+    },
+    {
+     "time": 154.59,
+     "src": "media/slides/ch07_016.webp",
+     "title": "Ванилька прищурилась и смотрит на Маркуса"
+    },
+    {
+     "time": 172.51,
+     "src": "media/slides/ch07_017.webp",
+     "title": "Маркус решительно поднимается со скамейки"
+    },
+    {
+     "time": 182.55,
+     "src": "media/slides/ch07_018.webp",
+     "title": "Вика ахает и прижимает Ванильку к себе"
+    },
+    {
+     "time": 183.97,
+     "src": "media/slides/ch07_019.webp",
+     "title": "Маркус холодно ставит условие и уходит прочь…"
+    },
+    {
+     "time": 196.88,
+     "src": "media/slides/ch07_020.webp",
+     "title": "На одной чаше Ванилька"
+    },
+    {
+     "time": 211.46,
+     "src": "media/slides/ch07_021.webp",
+     "title": "Спальня под крышей"
+    },
+    {
+     "time": 222.51,
+     "src": "media/slides/ch07_022.webp",
+     "title": "Ванилька перевернулась на спинку и подставила животик"
+    },
+    {
+     "time": 232.71,
+     "src": "media/slides/ch07_023.webp",
+     "title": "Нилс в дверях спальни мягко говорит"
+    },
+    {
+     "time": 241.84,
+     "src": "media/slides/ch07_024.webp",
+     "title": "Нилс протягивает кожаный мешочек с золотыми монетами"
+    },
+    {
+     "time": 252.87,
+     "src": "media/slides/ch07_025.webp",
+     "title": "Вика склонилась над Ванилькой"
+    },
+    {
+     "time": 261.0,
+     "src": "media/slides/ch07_026.webp",
+     "title": "Суп с клёцками и рыбный пирог"
+    },
+    {
+     "time": 277.19,
+     "src": "media/slides/ch07_027.webp",
+     "title": "Нилс и Лукас подались вперёд с горящими…"
+    },
+    {
+     "time": 280.73,
+     "src": "media/slides/ch07_028.webp",
+     "title": "Над столом парят видения её мира"
+    },
+    {
+     "time": 292.37,
+     "src": "media/slides/ch07_029.webp",
+     "title": "Вика будто впервые видит свой Кристаллинск"
+    },
+    {
+     "time": 303.72,
+     "src": "media/slides/ch07_030.webp",
+     "title": "Лукас недоверчиво и обиженно отмахивается"
+    },
+    {
+     "time": 320.42,
+     "src": "media/slides/ch07_031.webp",
+     "title": "Вика горячо возражает"
+    },
+    {
+     "time": 336.44,
+     "src": "media/slides/ch07_032.webp",
+     "title": "Нилс добродушно рассказывает"
+    },
+    {
+     "time": 355.1,
+     "src": "media/slides/ch07_033.webp",
+     "title": "Вика и Нилс смеются"
+    },
+    {
+     "time": 360.64,
+     "src": "media/slides/ch07_034.webp",
+     "title": "Трещат дрова"
+    },
+    {
+     "time": 371.73,
+     "src": "media/slides/ch07_035.webp",
+     "title": "Кукушка в часах"
+    },
+    {
+     "time": 380.3,
+     "src": "media/slides/ch07_036.webp",
+     "title": "Лукас серьёзно и проникновенно говорит дяде"
+    },
+    {
+     "time": 394.7,
+     "src": "media/slides/ch07_037.webp",
+     "title": "Нилс строго смотрит на племянника"
+    },
+    {
+     "time": 403.99,
+     "src": "media/slides/ch07_038.webp",
+     "title": "Люди проходят между Осколками по светящимся тропам…"
+    },
+    {
+     "time": 412.45,
+     "src": "media/slides/ch07_039.webp",
+     "title": "На разных Осколках люди обнимают давно потерянных…"
+    },
+    {
+     "time": 420.45,
+     "src": "media/slides/ch07_040.webp",
+     "title": "Нилс растерянно смотрит вслед уходящему Лукасу"
+    },
+    {
+     "time": 426.33,
+     "src": "media/slides/ch07_041.webp",
+     "title": "Вика поднимается по лестнице писать письмо тёте"
+    }
+   ],
+   "questions": [],
+   "circles": []
+  },
+  {
+   "id": "ch08",
+   "number": 8,
+   "title": "Раздел 8. Тайные констебли",
+   "shortTitle": "Тайные констебли",
+   "duration": 446.85,
+   "audio": "media/chapters/ch08.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch08_001.webp",
+     "title": "Утро в приюте"
+    },
+    {
+     "time": 10.98,
+     "src": "media/slides/ch08_002.webp",
+     "title": "Вика помогает Нилсу резать овощи"
+    },
+    {
+     "time": 24.34,
+     "src": "media/slides/ch08_003.webp",
+     "title": "Нилс откладывает нож"
+    },
+    {
+     "time": 28.7,
+     "src": "media/slides/ch08_004.webp",
+     "title": "Вика с любопытством спрашивает"
+    },
+    {
+     "time": 35.95,
+     "src": "media/slides/ch08_005.webp",
+     "title": "Лукас врывается в дом как ураган"
+    },
+    {
+     "time": 41.57,
+     "src": "media/slides/ch08_006.webp",
+     "title": "Лукас выпаливает новость"
+    },
+    {
+     "time": 50.42,
+     "src": "media/slides/ch08_007.webp",
+     "title": "Таинственные фигуры в высоких шапках-касках появляются на…"
+    },
+    {
+     "time": 60.82,
+     "src": "media/slides/ch08_008.webp",
+     "title": "Констебли уводят горожанина"
+    },
+    {
+     "time": 68.26,
+     "src": "media/slides/ch08_009.webp",
+     "title": "Вика чмокает Нилса в щёку и убегает…"
+    },
+    {
+     "time": 80.42,
+     "src": "media/slides/ch08_010.webp",
+     "title": "Нилс один на крыльце машет вслед"
+    },
+    {
+     "time": 95.52,
+     "src": "media/slides/ch08_011.webp",
+     "title": "У городских ворот толпа осаждает Маркуса"
+    },
+    {
+     "time": 110.25,
+     "src": "media/slides/ch08_012.webp",
+     "title": "Двое мужчин шепчутся в стороне"
+    },
+    {
+     "time": 126.14,
+     "src": "media/slides/ch08_013.webp",
+     "title": "Сложив ладони рупором"
+    },
+    {
+     "time": 128.96,
+     "src": "media/slides/ch08_014.webp",
+     "title": "Маркус сгребает письма в сумку и бежит…"
+    },
+    {
+     "time": 133.26,
+     "src": "media/slides/ch08_015.webp",
+     "title": "Трое на вершине холма переводят дыхание"
+    },
+    {
+     "time": 138.5,
+     "src": "media/slides/ch08_016.webp",
+     "title": "Маркус сухо говорит"
+    },
+    {
+     "time": 154.6,
+     "src": "media/slides/ch08_017.webp",
+     "title": "Рюкзак шевелится"
+    },
+    {
+     "time": 159.47,
+     "src": "media/slides/ch08_018.webp",
+     "title": "Вика протягивает мешочек с золотыми"
+    },
+    {
+     "time": 163.86,
+     "src": "media/slides/ch08_019.webp",
+     "title": "Отводя мешочек рукой"
+    },
+    {
+     "time": 168.0,
+     "src": "media/slides/ch08_020.webp",
+     "title": "Лукас торопливо уговаривает"
+    },
+    {
+     "time": 173.2,
+     "src": "media/slides/ch08_021.webp",
+     "title": "Сквозь зубы"
+    },
+    {
+     "time": 177.67,
+     "src": "media/slides/ch08_022.webp",
+     "title": "На дальних холмах фигуры в тёмных сюртуках…"
+    },
+    {
+     "time": 183.79,
+     "src": "media/slides/ch08_023.webp",
+     "title": "Коротко говорит ребятам бежать"
+    },
+    {
+     "time": 187.63,
+     "src": "media/slides/ch08_024.webp",
+     "title": "Лукас хитро ставит условие"
+    },
+    {
+     "time": 201.77,
+     "src": "media/slides/ch08_025.webp",
+     "title": "Маркус усмехается и пожимает руку Лукасу"
+    },
+    {
+     "time": 207.47,
+     "src": "media/slides/ch08_026.webp",
+     "title": "Ванилька на ладони"
+    },
+    {
+     "time": 222.65,
+     "src": "media/slides/ch08_027.webp",
+     "title": "Маркус смотрит на Ванильку с непонятной тоской"
+    },
+    {
+     "time": 232.77,
+     "src": "media/slides/ch08_028.webp",
+     "title": "Вика держит Ванильку у сердца"
+    },
+    {
+     "time": 243.43,
+     "src": "media/slides/ch08_029.webp",
+     "title": "Лукас ведёт их едва заметной тропой через…"
+    },
+    {
+     "time": 255.36,
+     "src": "media/slides/ch08_030.webp",
+     "title": "Стена Тумарья колышется сильнее обычного"
+    },
+    {
+     "time": 263.24,
+     "src": "media/slides/ch08_031.webp",
+     "title": "Маркус напряжённо всматривается в туман"
+    },
+    {
+     "time": 268.77,
+     "src": "media/slides/ch08_032.webp",
+     "title": "Вика отдаёт письмо и золотые"
+    },
+    {
+     "time": 276.68,
+     "src": "media/slides/ch08_033.webp",
+     "title": "Трое прячутся под корнями огромного дуба"
+    },
+    {
+     "time": 287.23,
+     "src": "media/slides/ch08_034.webp",
+     "title": "Мимо проходят констебли в чёрных сюртуках с…"
+    },
+    {
+     "time": 299.25,
+     "src": "media/slides/ch08_035.webp",
+     "title": "Констебль слушает голос из своей шапки-каски"
+    },
+    {
+     "time": 322.63,
+     "src": "media/slides/ch08_036.webp",
+     "title": "Вика под корнями дуба похолодела"
+    },
+    {
+     "time": 328.77,
+     "src": "media/slides/ch08_037.webp",
+     "title": "Вика испуганно спрашивает у Маркуса"
+    },
+    {
+     "time": 331.99,
+     "src": "media/slides/ch08_038.webp",
+     "title": "Маркус нехотя отвечает"
+    },
+    {
+     "time": 340.55,
+     "src": "media/slides/ch08_039.webp",
+     "title": "Вика в отчаянии"
+    },
+    {
+     "time": 344.62,
+     "src": "media/slides/ch08_040.webp",
+     "title": "Кулон на шнурке светится в полутьме леса"
+    },
+    {
+     "time": 356.96,
+     "src": "media/slides/ch08_041.webp",
+     "title": "Маркус холодно уходит к стене тумана"
+    },
+    {
+     "time": 364.61,
+     "src": "media/slides/ch08_042.webp",
+     "title": "Вика отчаянно кричит ему вслед"
+    },
+    {
+     "time": 370.39,
+     "src": "media/slides/ch08_043.webp",
+     "title": "Маркус жёстко оборачивается с насмешкой"
+    },
+    {
+     "time": 383.93,
+     "src": "media/slides/ch08_044.webp",
+     "title": "Ванилька выбирается на плечо Вики и чирлыкает"
+    },
+    {
+     "time": 395.47,
+     "src": "media/slides/ch08_045.webp",
+     "title": "Как по команде «стоп»"
+    },
+    {
+     "time": 405.23,
+     "src": "media/slides/ch08_046.webp",
+     "title": "Маркус растерянно говорит"
+    },
+    {
+     "time": 407.47,
+     "src": "media/slides/ch08_047.webp",
+     "title": "Из-за деревьев выскакивают констебли со свистками"
+    },
+    {
+     "time": 411.86,
+     "src": "media/slides/ch08_048.webp",
+     "title": "Маркус бежит к стене тумана"
+    },
+    {
+     "time": 418.44,
+     "src": "media/slides/ch08_049.webp",
+     "title": "Она прижимает Ванильку к груди и бежит…"
+    },
+    {
+     "time": 429.4,
+     "src": "media/slides/ch08_050.webp",
+     "title": "Маркус на полном ходу влетает в туман…"
+    },
+    {
+     "time": 435.98,
+     "src": "media/slides/ch08_051.webp",
+     "title": "За ней мчится Лукас"
+    },
+    {
+     "time": 441.68,
+     "src": "media/slides/ch08_052.webp",
+     "title": "Вика зажмурилась и влетает в стену чёрного…"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c13_ch08_0",
+     "shortsCode": "Круг 13",
+     "time": 207.67,
+     "question": "Чем платить за мечту — вниманием или ею самой?",
+     "anchor": "Остановимся. Мечте нужно только внимание — и Нилс добавил, что",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch09",
+   "number": 9,
+   "title": "Раздел 9. Тумарье",
+   "shortTitle": "Тумарье",
+   "duration": 516.82,
+   "audio": "media/chapters/ch09.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch09_001.webp",
+     "title": "Тьма тумана обрушивается на Вику"
+    },
+    {
+     "time": 4.86,
+     "src": "media/slides/ch09_002.webp",
+     "title": "Школьный спортзал"
+    },
+    {
+     "time": 13.61,
+     "src": "media/slides/ch09_003.webp",
+     "title": "В тёмном тумане Вика выпрямляется и глубоко…"
+    },
+    {
+     "time": 27.88,
+     "src": "media/slides/ch09_004.webp",
+     "title": "Тёмный пыльный чулан"
+    },
+    {
+     "time": 41.6,
+     "src": "media/slides/ch09_005.webp",
+     "title": "Вика в чулане вдруг поднимает голову"
+    },
+    {
+     "time": 54.08,
+     "src": "media/slides/ch09_006.webp",
+     "title": "По стеклу ползут капли дождя"
+    },
+    {
+     "time": 73.56,
+     "src": "media/slides/ch09_007.webp",
+     "title": "Ванилька шевелится на руках"
+    },
+    {
+     "time": 78.49,
+     "src": "media/slides/ch09_008.webp",
+     "title": "Кулон на груди Вики сияет"
+    },
+    {
+     "time": 92.86,
+     "src": "media/slides/ch09_009.webp",
+     "title": "Вика зовёт в тумане"
+    },
+    {
+     "time": 94.84,
+     "src": "media/slides/ch09_010.webp",
+     "title": "Туман снова сомкнулся"
+    },
+    {
+     "time": 107.75,
+     "src": "media/slides/ch09_011.webp",
+     "title": "Ванилька расправляет крылья и улетает в туман"
+    },
+    {
+     "time": 112.92,
+     "src": "media/slides/ch09_012.webp",
+     "title": "Вика сидит на земле в тумане и…"
+    },
+    {
+     "time": 118.75,
+     "src": "media/slides/ch09_013.webp",
+     "title": "Чужое воспоминание бледной картинкой"
+    },
+    {
+     "time": 125.7,
+     "src": "media/slides/ch09_014.webp",
+     "title": "Силуэт взрослого мужчины выставляет щенка за дверь…"
+    },
+    {
+     "time": 133.12,
+     "src": "media/slides/ch09_015.webp",
+     "title": "Ванилька возвращается на плечо Вики и громко…"
+    },
+    {
+     "time": 138.73,
+     "src": "media/slides/ch09_016.webp",
+     "title": "Вика поднимается на ноги"
+    },
+    {
+     "time": 158.66,
+     "src": "media/slides/ch09_017.webp",
+     "title": "В котором плавают десятки бледных чужих картинок-воспоминаний"
+    },
+    {
+     "time": 173.22,
+     "src": "media/slides/ch09_018.webp",
+     "title": "Вика держит в одной руке тёплый свой…"
+    },
+    {
+     "time": 189.26,
+     "src": "media/slides/ch09_019.webp",
+     "title": "Из тумана к Вике протягивается рука и…"
+    },
+    {
+     "time": 191.63,
+     "src": "media/slides/ch09_020.webp",
+     "title": "Маркус крепко держит Вику за руку в…"
+    },
+    {
+     "time": 193.25,
+     "src": "media/slides/ch09_021.webp",
+     "title": "Вика останавливается и упирается"
+    },
+    {
+     "time": 199.76,
+     "src": "media/slides/ch09_022.webp",
+     "title": "Свет Ванильки выхватывает из тумана Лукаса"
+    },
+    {
+     "time": 211.89,
+     "src": "media/slides/ch09_023.webp",
+     "title": "Маркус раздражённо объясняет"
+    },
+    {
+     "time": 229.07,
+     "src": "media/slides/ch09_024.webp",
+     "title": "Вика отчаянно сжимает кулаки"
+    },
+    {
+     "time": 231.79,
+     "src": "media/slides/ch09_025.webp",
+     "title": "Маркус холодно и жёстко говорит"
+    },
+    {
+     "time": 239.11,
+     "src": "media/slides/ch09_026.webp",
+     "title": "Трое в тумане"
+    },
+    {
+     "time": 259.19,
+     "src": "media/slides/ch09_027.webp",
+     "title": "Маленькая фигурка на краю пропасти в тумане"
+    },
+    {
+     "time": 269.95,
+     "src": "media/slides/ch09_028.webp",
+     "title": "Вика решительно поворачивается к Лукасу"
+    },
+    {
+     "time": 273.1,
+     "src": "media/slides/ch09_029.webp",
+     "title": "Маркус сердито всплёскивает руками"
+    },
+    {
+     "time": 287.28,
+     "src": "media/slides/ch09_030.webp",
+     "title": "Вика со злостью выпрямляется"
+    },
+    {
+     "time": 299.99,
+     "src": "media/slides/ch09_031.webp",
+     "title": "Вика с упрямо сжатыми губами"
+    },
+    {
+     "time": 307.11,
+     "src": "media/slides/ch09_032.webp",
+     "title": "Маркус угрожающе делает шаг прочь"
+    },
+    {
+     "time": 310.16,
+     "src": "media/slides/ch09_033.webp",
+     "title": "Вика спокойно смотрит на Маркуса"
+    },
+    {
+     "time": 316.72,
+     "src": "media/slides/ch09_034.webp",
+     "title": "Вика тянет Лукаса за безвольную руку"
+    },
+    {
+     "time": 338.91,
+     "src": "media/slides/ch09_035.webp",
+     "title": "Вика обеими руками тащит Лукаса"
+    },
+    {
+     "time": 355.56,
+     "src": "media/slides/ch09_036.webp",
+     "title": "Лукас делает первый шаг"
+    },
+    {
+     "time": 360.28,
+     "src": "media/slides/ch09_037.webp",
+     "title": "Вика хрипло просит Маркуса вести"
+    },
+    {
+     "time": 361.68,
+     "src": "media/slides/ch09_038.webp",
+     "title": "Маркус ведёт за руку Вику"
+    },
+    {
+     "time": 377.88,
+     "src": "media/slides/ch09_039.webp",
+     "title": "В тумане рядом бредёт бледная стонущая тень…"
+    },
+    {
+     "time": 389.76,
+     "src": "media/slides/ch09_040.webp",
+     "title": "Вика шёпотом спрашивает"
+    },
+    {
+     "time": 395.01,
+     "src": "media/slides/ch09_041.webp",
+     "title": "Маркус равнодушно отвечает"
+    },
+    {
+     "time": 400.91,
+     "src": "media/slides/ch09_042.webp",
+     "title": "Вика в сердцах кричит на Маркуса"
+    },
+    {
+     "time": 413.25,
+     "src": "media/slides/ch09_043.webp",
+     "title": "Вика из последних сил держит руку Лукаса"
+    },
+    {
+     "time": 433.05,
+     "src": "media/slides/ch09_044.webp",
+     "title": "На глазах Вики слёзы"
+    },
+    {
+     "time": 438.71,
+     "src": "media/slides/ch09_045.webp",
+     "title": "Из тумана выступает огромный рычащий бультерьер"
+    },
+    {
+     "time": 449.31,
+     "src": "media/slides/ch09_046.webp",
+     "title": "Вместо страха в Вике вспыхивает злость"
+    },
+    {
+     "time": 458.91,
+     "src": "media/slides/ch09_047.webp",
+     "title": "Вика громко и уверенно кричит на тёмного…"
+    },
+    {
+     "time": 461.69,
+     "src": "media/slides/ch09_048.webp",
+     "title": "Тёмный пёс рассыпается"
+    },
+    {
+     "time": 467.86,
+     "src": "media/slides/ch09_049.webp",
+     "title": "Вика падает без сил"
+    },
+    {
+     "time": 479.18,
+     "src": "media/slides/ch09_050.webp",
+     "title": "Воспоминание первой главы"
+    },
+    {
+     "time": 493.76,
+     "src": "media/slides/ch09_051.webp",
+     "title": "Маленькая Вика бросается на Кольку"
+    },
+    {
+     "time": 503.48,
+     "src": "media/slides/ch09_052.webp",
+     "title": "Мусорное ведро Ово с серой дымкой"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c14_ch09_0",
+     "shortsCode": "Круг 14",
+     "time": 158.86,
+     "question": "Почему в Тумарье чужая боль кажется своей?",
+     "anchor": "Посмотрите, чем страшно Тумарье. Не чудовищами. Оно подсовывает чужую боль,",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c15_ch09_0",
+     "shortsCode": "Круг 15",
+     "time": 239.31,
+     "question": "Бросить Лукаса или пропасть втроём?",
+     "anchor": "Вот оно, дно. Маркус говорит правду: двоих не вытянуть. Лукас",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c16_ch09_0",
+     "shortsCode": "Круг 16",
+     "time": 479.38,
+     "question": "Почему Тумарье послало Вике Рафа — и почему её спасла злость?",
+     "anchor": "Помните? В первой главе тот же Раф рылся в её",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch10",
+   "number": 10,
+   "title": "Раздел 10. Куидам",
+   "shortTitle": "Куидам",
+   "duration": 295.59,
+   "audio": "media/chapters/ch10.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch10_001.webp",
+     "title": "Яркий солнечный свет"
+    },
+    {
+     "time": 3.84,
+     "src": "media/slides/ch10_002.webp",
+     "title": "Вика лежит на песке у моря"
+    },
+    {
+     "time": 17.12,
+     "src": "media/slides/ch10_003.webp",
+     "title": "Вика садится и видит Лукаса рядом"
+    },
+    {
+     "time": 27.52,
+     "src": "media/slides/ch10_004.webp",
+     "title": "Глаза смотрят в никуда"
+    },
+    {
+     "time": 34.95,
+     "src": "media/slides/ch10_005.webp",
+     "title": "Маркус шлёпает Лукаса по щекам и щёлкает…"
+    },
+    {
+     "time": 41.46,
+     "src": "media/slides/ch10_006.webp",
+     "title": "Маркус зажимает Лукасу нос и дёргает за…"
+    },
+    {
+     "time": 48.43,
+     "src": "media/slides/ch10_007.webp",
+     "title": "Лукас обхватил колени и раскачивается"
+    },
+    {
+     "time": 54.66,
+     "src": "media/slides/ch10_008.webp",
+     "title": "Маркус устало объясняет"
+    },
+    {
+     "time": 74.55,
+     "src": "media/slides/ch10_009.webp",
+     "title": "Вика с отчаянием спрашивает"
+    },
+    {
+     "time": 77.15,
+     "src": "media/slides/ch10_010.webp",
+     "title": "Маркус неожиданно мягко говорит"
+    },
+    {
+     "time": 95.55,
+     "src": "media/slides/ch10_011.webp",
+     "title": "Вика трясёт Лукаса за плечо и горячо…"
+    },
+    {
+     "time": 106.65,
+     "src": "media/slides/ch10_012.webp",
+     "title": "Лукас перестаёт раскачиваться и медленно отпускает колени"
+    },
+    {
+     "time": 112.57,
+     "src": "media/slides/ch10_013.webp",
+     "title": "Лукас жалобно стонет"
+    },
+    {
+     "time": 119.6,
+     "src": "media/slides/ch10_014.webp",
+     "title": "Вика держит его за плечи"
+    },
+    {
+     "time": 123.98,
+     "src": "media/slides/ch10_015.webp",
+     "title": "Маркус невозмутимо пожимает плечами"
+    },
+    {
+     "time": 132.04,
+     "src": "media/slides/ch10_016.webp",
+     "title": "Вика уговаривает Лукаса"
+    },
+    {
+     "time": 142.02,
+     "src": "media/slides/ch10_017.webp",
+     "title": "Лукас сидит на скале над морем"
+    },
+    {
+     "time": 162.04,
+     "src": "media/slides/ch10_018.webp",
+     "title": "Трое поднимаются по длинной каменной лестнице с…"
+    },
+    {
+     "time": 167.66,
+     "src": "media/slides/ch10_019.webp",
+     "title": "Куидам на вершине скалы"
+    },
+    {
+     "time": 178.91,
+     "src": "media/slides/ch10_020.webp",
+     "title": "Загораются фонари"
+    },
+    {
+     "time": 192.68,
+     "src": "media/slides/ch10_021.webp",
+     "title": "Маркус уверенно ведёт их по улицам Куидама"
+    },
+    {
+     "time": 197.61,
+     "src": "media/slides/ch10_022.webp",
+     "title": "Маркус говорит с лавочником в полупустом магазинчике"
+    },
+    {
+     "time": 203.88,
+     "src": "media/slides/ch10_023.webp",
+     "title": "Низкая башня Белого маяка с круглой крышей…"
+    },
+    {
+     "time": 210.61,
+     "src": "media/slides/ch10_024.webp",
+     "title": "Вика у двери"
+    },
+    {
+     "time": 220.98,
+     "src": "media/slides/ch10_025.webp",
+     "title": "Ванилька высовывает клюв из рюкзака и прячется…"
+    },
+    {
+     "time": 230.5,
+     "src": "media/slides/ch10_026.webp",
+     "title": "Вика смотрит на Маркуса и решает про…"
+    },
+    {
+     "time": 243.11,
+     "src": "media/slides/ch10_027.webp",
+     "title": "Вика тихо гладит Ванильку"
+    },
+    {
+     "time": 261.95,
+     "src": "media/slides/ch10_028.webp",
+     "title": "Вика стучит в дверь"
+    },
+    {
+     "time": 262.75,
+     "src": "media/slides/ch10_029.webp",
+     "title": "Вика сжимает кулаки и вздёргивает подбородок"
+    },
+    {
+     "time": 290.47,
+     "src": "media/slides/ch10_030.webp",
+     "title": "На пороге полная женщина с очками на…"
+    }
+   ],
+   "questions": [],
+   "circles": []
+  },
+  {
+   "id": "ch11",
+   "number": 11,
+   "title": "Раздел 11. Тётя",
+   "shortTitle": "Тётя",
+   "duration": 364.51,
+   "audio": "media/chapters/ch11.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch11_001.webp",
+     "title": "Вика неуверенно на пороге"
+    },
+    {
+     "time": 5.48,
+     "src": "media/slides/ch11_002.webp",
+     "title": "Тётя ахает и обнимает Вику"
+    },
+    {
+     "time": 13.7,
+     "src": "media/slides/ch11_003.webp",
+     "title": "Тётя бросает быстрый взгляд на темнохода и…"
+    },
+    {
+     "time": 15.73,
+     "src": "media/slides/ch11_004.webp",
+     "title": "Картины с океаном"
+    },
+    {
+     "time": 25.93,
+     "src": "media/slides/ch11_005.webp",
+     "title": "Вика торопливо рассказывает"
+    },
+    {
+     "time": 47.79,
+     "src": "media/slides/ch11_006.webp",
+     "title": "Тётя уклончиво отвечает"
+    },
+    {
+     "time": 55.92,
+     "src": "media/slides/ch11_007.webp",
+     "title": "Облокотившись о стену"
+    },
+    {
+     "time": 71.19,
+     "src": "media/slides/ch11_008.webp",
+     "title": "Маркус насмешливо кривит губы и поворачивается к…"
+    },
+    {
+     "time": 76.1,
+     "src": "media/slides/ch11_009.webp",
+     "title": "Вика порывисто останавливает Маркуса у двери"
+    },
+    {
+     "time": 84.66,
+     "src": "media/slides/ch11_010.webp",
+     "title": "Маркус равнодушно пожимает плечами в дверях"
+    },
+    {
+     "time": 87.98,
+     "src": "media/slides/ch11_011.webp",
+     "title": "Вика растерянно смотрит на закрывшуюся дверь"
+    },
+    {
+     "time": 105.56,
+     "src": "media/slides/ch11_012.webp",
+     "title": "Тётя неодобрительно качает головой вслед темноходу"
+    },
+    {
+     "time": 111.92,
+     "src": "media/slides/ch11_013.webp",
+     "title": "Тётя деловито прикидывает"
+    },
+    {
+     "time": 123.57,
+     "src": "media/slides/ch11_014.webp",
+     "title": "Вика не верит своим ушам"
+    },
+    {
+     "time": 125.61,
+     "src": "media/slides/ch11_015.webp",
+     "title": "Тётя деловито понизила голос"
+    },
+    {
+     "time": 136.68,
+     "src": "media/slides/ch11_016.webp",
+     "title": "Вокруг неё всплывают картинки"
+    },
+    {
+     "time": 152.52,
+     "src": "media/slides/ch11_017.webp",
+     "title": "Тётя командирским тоном перечисляет"
+    },
+    {
+     "time": 165.13,
+     "src": "media/slides/ch11_018.webp",
+     "title": "Самый последний луч другого цвета"
+    },
+    {
+     "time": 170.91,
+     "src": "media/slides/ch11_019.webp",
+     "title": "Предмет из другого мира светится на ладони"
+    },
+    {
+     "time": 177.82,
+     "src": "media/slides/ch11_020.webp",
+     "title": "Голубой последний луч на заброшенной остановке"
+    },
+    {
+     "time": 193.63,
+     "src": "media/slides/ch11_021.webp",
+     "title": "Вика растерянно считает дни"
+    },
+    {
+     "time": 203.23,
+     "src": "media/slides/ch11_022.webp",
+     "title": "Тётя сухо говорит"
+    },
+    {
+     "time": 206.79,
+     "src": "media/slides/ch11_023.webp",
+     "title": "Песочные часы в тумане"
+    },
+    {
+     "time": 213.37,
+     "src": "media/slides/ch11_024.webp",
+     "title": "Комнату заливают оранжевые лучи заката"
+    },
+    {
+     "time": 220.63,
+     "src": "media/slides/ch11_025.webp",
+     "title": "Вика у окна на закате"
+    },
+    {
+     "time": 239.9,
+     "src": "media/slides/ch11_026.webp",
+     "title": "Что Вика нашла"
+    },
+    {
+     "time": 254.42,
+     "src": "media/slides/ch11_027.webp",
+     "title": "Вика осторожно спрашивает"
+    },
+    {
+     "time": 258.16,
+     "src": "media/slides/ch11_028.webp",
+     "title": "Тётя твёрдо закрывает тему"
+    },
+    {
+     "time": 267.82,
+     "src": "media/slides/ch11_029.webp",
+     "title": "Тётя надевает очки и разглядывает кулон у…"
+    },
+    {
+     "time": 275.04,
+     "src": "media/slides/ch11_030.webp",
+     "title": "Вокруг неё острая жёлтая дымка"
+    },
+    {
+     "time": 286.72,
+     "src": "media/slides/ch11_031.webp",
+     "title": "Тётя очень серьёзно говорит"
+    },
+    {
+     "time": 293.74,
+     "src": "media/slides/ch11_032.webp",
+     "title": "В углу стонет Лукас"
+    },
+    {
+     "time": 306.27,
+     "src": "media/slides/ch11_033.webp",
+     "title": "Тётя улыбается Ванильке"
+    },
+    {
+     "time": 314.02,
+     "src": "media/slides/ch11_034.webp",
+     "title": "Вика держит Лукаса за руку"
+    },
+    {
+     "time": 331.17,
+     "src": "media/slides/ch11_035.webp",
+     "title": "Вика подводит Лукаса к распахнутому окну"
+    },
+    {
+     "time": 342.75,
+     "src": "media/slides/ch11_036.webp",
+     "title": "Вика шепчет Лукасу у окна"
+    },
+    {
+     "time": 351.97,
+     "src": "media/slides/ch11_037.webp",
+     "title": "Порыв ветра ударяет им в лицо"
+    },
+    {
+     "time": 355.28,
+     "src": "media/slides/ch11_038.webp",
+     "title": "Лукас вздрагивает и хватает Вику за руку"
+    },
+    {
+     "time": 359.16,
+     "src": "media/slides/ch11_039.webp",
+     "title": "Лукас ожил и изумлённо смотрит на море"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c18_ch11_0",
+     "shortsCode": "Круг 18",
+     "time": 220.83,
+     "question": "Первое сентября всё-таки наступило. Что Вика выиграла?",
+     "anchor": "Вот и второе дно. Вика не хотела, чтобы тридцать первое",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch12",
+   "number": 12,
+   "title": "Раздел 12. Радиопередатчик и после книги",
+   "shortTitle": "Радиопередатчик и после книги",
+   "duration": 252.06,
+   "audio": "media/chapters/ch12.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch12_001.webp",
+     "title": "Полосатое покрывало"
+    },
+    {
+     "time": 9.37,
+     "src": "media/slides/ch12_002.webp",
+     "title": "Вика лежит без сна"
+    },
+    {
+     "time": 22.58,
+     "src": "media/slides/ch12_003.webp",
+     "title": "Вика шёпотом разговаривает с Ванилькой"
+    },
+    {
+     "time": 29.21,
+     "src": "media/slides/ch12_004.webp",
+     "title": "Лукас спит в соседней комнате"
+    },
+    {
+     "time": 42.66,
+     "src": "media/slides/ch12_005.webp",
+     "title": "Мама в Кристаллинске ждёт у окна"
+    },
+    {
+     "time": 47.38,
+     "src": "media/slides/ch12_006.webp",
+     "title": "Вика упрямо смотрит в окно на чужие…"
+    },
+    {
+     "time": 58.12,
+     "src": "media/slides/ch12_007.webp",
+     "title": "Закинув руки за голову"
+    },
+    {
+     "time": 64.44,
+     "src": "media/slides/ch12_008.webp",
+     "title": "Видение будущей встречи"
+    },
+    {
+     "time": 71.28,
+     "src": "media/slides/ch12_009.webp",
+     "title": "Парящие Осколки мира медленно сходятся вместе"
+    },
+    {
+     "time": 79.56,
+     "src": "media/slides/ch12_010.webp",
+     "title": "В кулоне вспыхивают и гаснут серебристые искры"
+    },
+    {
+     "time": 94.22,
+     "src": "media/slides/ch12_011.webp",
+     "title": "Тётя бесшумно приоткрывает дверь спальни"
+    },
+    {
+     "time": 97.73,
+     "src": "media/slides/ch12_012.webp",
+     "title": "Тётя идёт через кухонный чулан между мешками…"
+    },
+    {
+     "time": 108.84,
+     "src": "media/slides/ch12_013.webp",
+     "title": "Маленькая комнатка в башне маяка"
+    },
+    {
+     "time": 126.4,
+     "src": "media/slides/ch12_014.webp",
+     "title": "Тётя говорит в микрофон"
+    },
+    {
+     "time": 131.08,
+     "src": "media/slides/ch12_015.webp",
+     "title": "Восемь маяков на скале"
+    },
+    {
+     "time": 135.14,
+     "src": "media/slides/ch12_016.webp",
+     "title": "Тётя у радиопередатчика в тени"
+    },
+    {
+     "time": 147.51,
+     "src": "media/slides/ch12_017.webp",
+     "title": "Маркус уходит в ночи по улице Куидама"
+    },
+    {
+     "time": 159.88,
+     "src": "media/slides/ch12_018.webp",
+     "title": "Вика между двумя взрослыми"
+    },
+    {
+     "time": 175.46,
+     "src": "media/slides/ch12_019.webp",
+     "title": "Вика стоит у края моря тридцать первого…"
+    },
+    {
+     "time": 185.17,
+     "src": "media/slides/ch12_020.webp",
+     "title": "Отводящий взгляд"
+    },
+    {
+     "time": 196.26,
+     "src": "media/slides/ch12_021.webp",
+     "title": "Жители Ово выносят вёдра с серой дымкой"
+    },
+    {
+     "time": 205.51,
+     "src": "media/slides/ch12_022.webp",
+     "title": "Лукас в свете экрана глотает серые тучки…"
+    },
+    {
+     "time": 216.23,
+     "src": "media/slides/ch12_023.webp",
+     "title": "Горсть морских стёкол на ладони взрослого и…"
+    },
+    {
+     "time": 229.37,
+     "src": "media/slides/ch12_024.webp",
+     "title": "Вика гладит серую дымку тревоги и спрашивает"
+    },
+    {
+     "time": 237.26,
+     "src": "media/slides/ch12_025.webp",
+     "title": "Мама наклоняется к маленькой Вике и с…"
+    },
+    {
+     "time": 245.5,
+     "src": "media/slides/ch12_026.webp",
+     "title": "Вика с Ванилькой на плече смотрит с…"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q_c17_ch12_0",
+     "shortsCode": "Круг 17",
+     "time": 135.34,
+     "question": "Кому верить: тёте, которая командует, или наёмнику, который довёл?",
+     "anchor": "Кому говорит тётя? Книга не называет. Она обняла Вику, назвала",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c19_ch12_0",
+     "shortsCode": "Круг 19",
+     "time": 175.66,
+     "question": "Где в нашей жизни тридцать первое августа — и не Колька ли мы сами?",
+     "anchor": "А теперь о нас. У каждого бывает своё тридцать первое",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    },
+    {
+     "id": "q_c20_ch12_0",
+     "shortsCode": "Круг 20",
+     "time": 216.43,
+     "question": "Практика",
+     "anchor": "И напоследок — несколько маленьких заданий, они в ролике круга",
+     "shortSrc": null,
+     "youtubeId": null,
+     "youtubeUrl": null,
+     "durationSec": 12
+    }
+   ],
+   "circles": []
+  },
+  {
+   "id": "ch13",
+   "number": 13,
+   "title": "Раздел 13. Как пройти через Тумарье",
+   "shortTitle": "Как пройти через Тумарье",
+   "duration": 523.14,
+   "audio": "media/chapters/ch13.mp3",
+   "slides": [
+    {
+     "time": 0.0,
+     "src": "media/slides/ch13_001.webp",
+     "title": "Стена Тумарья на окраине города в сумерках, огромная…"
+    },
+    {
+     "time": 6.04,
+     "src": "media/slides/ch13_002.webp",
+     "title": "Мусорщик на скрипучей телеге с осликом везёт тюки…"
+    },
+    {
+     "time": 10.05,
+     "src": "media/slides/ch13_003.webp",
+     "title": "Тумарье вспухает и подползает к краю поля, переливаясь…"
+    },
+    {
+     "time": 16.29,
+     "src": "media/slides/ch13_004.webp",
+     "title": "Три маленькие фигуры перед стеной тумана, спиной к…"
+    },
+    {
+     "time": 22.54,
+     "src": "media/slides/ch13_005.webp",
+     "title": "Давнее прошлое, приглушённые краски"
+    },
+    {
+     "time": 27.19,
+     "src": "media/slides/ch13_006.webp",
+     "title": "Майстер Нилс, моложе и без седины, с фонарём…"
+    },
+    {
+     "time": 30.68,
+     "src": "media/slides/ch13_007.webp",
+     "title": "Майстер Нилс бредёт по мощёной улице Ово, ссутулившись…"
+    },
+    {
+     "time": 36.1,
+     "src": "media/slides/ch13_008.webp",
+     "title": "Вика и Лукас едут вдвоём на колесипеде по…"
+    },
+    {
+     "time": 45.86,
+     "src": "media/slides/ch13_009.webp",
+     "title": "Майстер Нилс стоит на крыльце своего дома, вросшего…"
+    },
+    {
+     "time": 55.54,
+     "src": "media/slides/ch13_010.webp",
+     "title": "Ужин на кухне Нилса"
+    },
+    {
+     "time": 62.26,
+     "src": "media/slides/ch13_011.webp",
+     "title": "Майстер Нилс смущённо улыбается и протирает пенсне платком…"
+    },
+    {
+     "time": 69.46,
+     "src": "media/slides/ch13_012.webp",
+     "title": "На подоконнике кухни в чашке плавает первый весенний…"
+    },
+    {
+     "time": 73.78,
+     "src": "media/slides/ch13_013.webp",
+     "title": "Майстер Нилс сидит в кресле среди мечт на…"
+    },
+    {
+     "time": 81.44,
+     "src": "media/slides/ch13_014.webp",
+     "title": "Первая ночь"
+    },
+    {
+     "time": 90.59,
+     "src": "media/slides/ch13_015.webp",
+     "title": "Крупно руки майстера Нилса"
+    },
+    {
+     "time": 93.64,
+     "src": "media/slides/ch13_016.webp",
+     "title": "Крупно"
+    },
+    {
+     "time": 97.2,
+     "src": "media/slides/ch13_017.webp",
+     "title": "Крупно"
+    },
+    {
+     "time": 102.79,
+     "src": "media/slides/ch13_018.webp",
+     "title": "Вика отхлёбывает чай из чашки и удивлённо прислушивается…"
+    },
+    {
+     "time": 108.52,
+     "src": "media/slides/ch13_019.webp",
+     "title": "Майстер Нилс один на вечерней кухне, рядом с…"
+    },
+    {
+     "time": 118.55,
+     "src": "media/slides/ch13_020.webp",
+     "title": "Натюрморт"
+    },
+    {
+     "time": 125.24,
+     "src": "media/slides/ch13_021.webp",
+     "title": "Майстер Нилс сидит за столом, держит чашку обеими…"
+    },
+    {
+     "time": 132.88,
+     "src": "media/slides/ch13_022.webp",
+     "title": "Вика у окна кухни делает глубокий вдох и…"
+    },
+    {
+     "time": 141.04,
+     "src": "media/slides/ch13_023.webp",
+     "title": "Утро в приюте"
+    },
+    {
+     "time": 147.42,
+     "src": "media/slides/ch13_024.webp",
+     "title": "Вика гладит мечту по мягкой головке, мечта жмурится…"
+    },
+    {
+     "time": 151.01,
+     "src": "media/slides/ch13_025.webp",
+     "title": "Майстер Нилс поднимает над головой цветную жестянку, похожую…"
+    },
+    {
+     "time": 156.19,
+     "src": "media/slides/ch13_026.webp",
+     "title": "Огород на склоне холма"
+    },
+    {
+     "time": 158.44,
+     "src": "media/slides/ch13_027.webp",
+     "title": "Майстер Нилс разливает сиреневый сироп по мисочкам, по…"
+    },
+    {
+     "time": 166.57,
+     "src": "media/slides/ch13_028.webp",
+     "title": "Две фигуры рядом, как на двойном портрете"
+    },
+    {
+     "time": 173.74,
+     "src": "media/slides/ch13_029.webp",
+     "title": "Внутри Тумарья"
+    },
+    {
+     "time": 180.53,
+     "src": "media/slides/ch13_030.webp",
+     "title": "Дом Нилса, вросший одним боком в холм, на…"
+    },
+    {
+     "time": 190.87,
+     "src": "media/slides/ch13_031.webp",
+     "title": "На мощёной улице Ово Лукас горячо что-то предлагает…"
+    },
+    {
+     "time": 195.67,
+     "src": "media/slides/ch13_032.webp",
+     "title": "Майстер Нилс вздрагивает и отворачивается, будто вспомнив что-то…"
+    },
+    {
+     "time": 201.58,
+     "src": "media/slides/ch13_033.webp",
+     "title": "Спальня под крышей"
+    },
+    {
+     "time": 205.28,
+     "src": "media/slides/ch13_034.webp",
+     "title": "Маркус с заплечной сумкой уходит в стену тумана…"
+    },
+    {
+     "time": 211.14,
+     "src": "media/slides/ch13_035.webp",
+     "title": "Майстер Нилс стоит у окна своего дома и…"
+    },
+    {
+     "time": 218.64,
+     "src": "media/slides/ch13_036.webp",
+     "title": "Майстер Нилс сидит один за столом на кухне…"
+    },
+    {
+     "time": 223.77,
+     "src": "media/slides/ch13_037.webp",
+     "title": "Корни холма обнимают стены дома Нилса, вьюнок оплёл…"
+    },
+    {
+     "time": 229.48,
+     "src": "media/slides/ch13_038.webp",
+     "title": "Конфитюрная фреи Греты"
+    },
+    {
+     "time": 238.94,
+     "src": "media/slides/ch13_039.webp",
+     "title": "Фрея Грета серебряными щипчиками достаёт что-то невидимое из…"
+    },
+    {
+     "time": 243.44,
+     "src": "media/slides/ch13_040.webp",
+     "title": "Вика с ложечкой варенья во рту зажмурилась от…"
+    },
+    {
+     "time": 253.34,
+     "src": "media/slides/ch13_041.webp",
+     "title": "Лукас облизывает пустую банку из-под варенья, фрея Грета…"
+    },
+    {
+     "time": 256.5,
+     "src": "media/slides/ch13_042.webp",
+     "title": "Мэр отсчитывает монеты за баночку медово-жёлтого варенья с…"
+    },
+    {
+     "time": 258.75,
+     "src": "media/slides/ch13_043.webp",
+     "title": "Фрея Грета ласково улыбается Вике через прилавок, её…"
+    },
+    {
+     "time": 263.04,
+     "src": "media/slides/ch13_044.webp",
+     "title": "Витрина конфитюрной вечером"
+    },
+    {
+     "time": 270.86,
+     "src": "media/slides/ch13_045.webp",
+     "title": "Горожане Ово выстроились в очередь к конфитюрной с…"
+    },
+    {
+     "time": 282.36,
+     "src": "media/slides/ch13_046.webp",
+     "title": "Семья Ово за ужином"
+    },
+    {
+     "time": 284.2,
+     "src": "media/slides/ch13_047.webp",
+     "title": "Внутри Тумарья вокруг Вики проступают бледные полупрозрачные картинки…"
+    },
+    {
+     "time": 289.26,
+     "src": "media/slides/ch13_048.webp",
+     "title": "Баночка варенья на прилавке, а в её стекле…"
+    },
+    {
+     "time": 295.94,
+     "src": "media/slides/ch13_049.webp",
+     "title": "Улица Ово"
+    },
+    {
+     "time": 302.01,
+     "src": "media/slides/ch13_050.webp",
+     "title": "Мусорщик сбрасывает тюки с телеги в стену тумана…"
+    },
+    {
+     "time": 304.18,
+     "src": "media/slides/ch13_051.webp",
+     "title": "Горожанин Ово проходит мимо собственной маленькой радости"
+    },
+    {
+     "time": 308.52,
+     "src": "media/slides/ch13_052.webp",
+     "title": "Бледное видение над Викой"
+    },
+    {
+     "time": 312.86,
+     "src": "media/slides/ch13_053.webp",
+     "title": "Горожанин Ово с пустым лицом сидит у окна…"
+    },
+    {
+     "time": 319.37,
+     "src": "media/slides/ch13_054.webp",
+     "title": "Внутри Тумарья"
+    },
+    {
+     "time": 327.0,
+     "src": "media/slides/ch13_055.webp",
+     "title": "Пекарня смеха на Часовой площади в день открытия"
+    },
+    {
+     "time": 330.84,
+     "src": "media/slides/ch13_056.webp",
+     "title": "Фрея Мерет протягивает Вике бумажную формочку с хрупким…"
+    },
+    {
+     "time": 333.72,
+     "src": "media/slides/ch13_057.webp",
+     "title": "Вика хихикает, прикрыв рот ладонью, вокруг неё рассыпаются…"
+    },
+    {
+     "time": 336.6,
+     "src": "media/slides/ch13_058.webp",
+     "title": "Стол пекарни"
+    },
+    {
+     "time": 340.92,
+     "src": "media/slides/ch13_059.webp",
+     "title": "Лукас незаметно подцепляет пояс на шортах толстяка, который…"
+    },
+    {
+     "time": 345.72,
+     "src": "media/slides/ch13_060.webp",
+     "title": "Вика едва сдерживает свой настоящий смешок и украдкой…"
+    },
+    {
+     "time": 352.92,
+     "src": "media/slides/ch13_061.webp",
+     "title": "Горожане у пекарни смеются одинаковым смехом, глаза пустые…"
+    },
+    {
+     "time": 360.17,
+     "src": "media/slides/ch13_062.webp",
+     "title": "Вика смеётся по-своему, искренне, над её головой своя…"
+    },
+    {
+     "time": 366.68,
+     "src": "media/slides/ch13_063.webp",
+     "title": "Стена Тумарья, и в ней проступают три светлые…"
+    },
+    {
+     "time": 371.14,
+     "src": "media/slides/ch13_064.webp",
+     "title": "Майстер Нилс заваривает чай, рядом мечта на подушке…"
+    },
+    {
+     "time": 378.13,
+     "src": "media/slides/ch13_065.webp",
+     "title": "Крупно"
+    },
+    {
+     "time": 384.63,
+     "src": "media/slides/ch13_066.webp",
+     "title": "Майстер Нилс у калитки своего дома, а за…"
+    },
+    {
+     "time": 392.0,
+     "src": "media/slides/ch13_067.webp",
+     "title": "Внутри Тумарья"
+    },
+    {
+     "time": 393.56,
+     "src": "media/slides/ch13_068.webp",
+     "title": "Рядом в тумане проходит бледная тень бедолаги, который…"
+    },
+    {
+     "time": 401.75,
+     "src": "media/slides/ch13_069.webp",
+     "title": "Маркус с холодным лицом пожимает плечами, вокруг него…"
+    },
+    {
+     "time": 406.43,
+     "src": "media/slides/ch13_070.webp",
+     "title": "Маркус крепко зажимает нос Лукасу и дёргает его…"
+    },
+    {
+     "time": 414.08,
+     "src": "media/slides/ch13_071.webp",
+     "title": "Маркус идёт сквозь туман, как сквозь пустоту"
+    },
+    {
+     "time": 419.76,
+     "src": "media/slides/ch13_072.webp",
+     "title": "Ладонь Маркуса с двадцатью золотыми монетами, а рядом…"
+    },
+    {
+     "time": 427.19,
+     "src": "media/slides/ch13_073.webp",
+     "title": "Маркус один, сидит на камне, лицо закрыто тенью…"
+    },
+    {
+     "time": 431.13,
+     "src": "media/slides/ch13_074.webp",
+     "title": "Маркус смотрит на Ванильку, выглянувшую из рюкзака Вики…"
+    },
+    {
+     "time": 435.76,
+     "src": "media/slides/ch13_075.webp",
+     "title": "Внутри Тумарья туман превращается в тёмный пыльный чулан…"
+    },
+    {
+     "time": 440.45,
+     "src": "media/slides/ch13_076.webp",
+     "title": "Бледное полупрозрачное чужое воспоминание"
+    },
+    {
+     "time": 445.14,
+     "src": "media/slides/ch13_077.webp",
+     "title": "Ванилька громко чирлыкает на плече у Вики, туман…"
+    },
+    {
+     "time": 455.45,
+     "src": "media/slides/ch13_078.webp",
+     "title": "Из тумана проступает силуэт громадного пса, очень похожего…"
+    },
+    {
+     "time": 462.95,
+     "src": "media/slides/ch13_079.webp",
+     "title": "Вика сжала кулаки и решительно шагнула навстречу туманному…"
+    },
+    {
+     "time": 468.16,
+     "src": "media/slides/ch13_080.webp",
+     "title": "Вика в тумане, вокруг неё две группы дымок"
+    },
+    {
+     "time": 475.29,
+     "src": "media/slides/ch13_081.webp",
+     "title": "Вика держит у груди свою тёплую цветную дымку…"
+    },
+    {
+     "time": 482.43,
+     "src": "media/slides/ch13_082.webp",
+     "title": "Вика идёт сквозь туман уверенно, кулон на шее…"
+    },
+    {
+     "time": 492.3,
+     "src": "media/slides/ch13_083.webp",
+     "title": "Три портрета рядом"
+    },
+    {
+     "time": 498.2,
+     "src": "media/slides/ch13_084.webp",
+     "title": "Маркус шагает сквозь туман с безразличным лицом, чужие…"
+    },
+    {
+     "time": 502.5,
+     "src": "media/slides/ch13_085.webp",
+     "title": "Вика идёт сквозь туман с Ванилькой на плече…"
+    },
+    {
+     "time": 505.72,
+     "src": "media/slides/ch13_086.webp",
+     "title": "Ово на закате, а вдоль его края медленно…"
+    },
+    {
+     "time": 511.63,
+     "src": "media/slides/ch13_087.webp",
+     "title": "Ванилька сидит на краю пустой тропинки и смотрит…"
+    },
+    {
+     "time": 515.92,
+     "src": "media/slides/ch13_088.webp",
+     "title": "Дом Нилса, вросший в холм, вечером"
+    }
+   ],
+   "questions": [],
+   "circles": []
+  }
+ ]
 }
